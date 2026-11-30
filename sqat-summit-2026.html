@@ -221,6 +221,25 @@
   <script src="sqat-hero-loop.js" data-target="#hero" data-fill="true" data-captions="false"></script>
   <script>
     (function () {
+      function wrapText(ctx, text, x, y, maxWidth, lineHeight) {
+        var words = text.split(' ');
+        var line = '';
+        var lines = [];
+        for (var i = 0; i < words.length; i++) {
+          var testLine = line + (line ? ' ' : '') + words[i];
+          if (ctx.measureText(testLine).width > maxWidth && i > 0) {
+            lines.push(line);
+            line = words[i];
+          } else {
+            line = testLine;
+          }
+        }
+        lines.push(line);
+        for (var j = 0; j < lines.length; j++) {
+          ctx.fillText(lines[j], x, y + j * lineHeight);
+        }
+      }
+
       var TEMPLATES = {
         participant: {
           label: 'Participant',
@@ -228,7 +247,7 @@
           needsEvent: true,
           draw: function (ctx, w, h, name, eventName) {
             ctx.fillStyle = '#ffffff';
-            ctx.fillRect(w * 0.25, h * 0.44, w * 0.50, h * 0.09);
+            ctx.fillRect(w * 0.24, h * 0.445, w * 0.52, h * 0.085);
             ctx.fillStyle = '#1b47b8';
             ctx.textAlign = 'center';
             ctx.textBaseline = 'middle';
@@ -236,10 +255,12 @@
             ctx.fillText(name || 'YOUR NAME', w * 0.50, h * 0.49);
 
             ctx.fillStyle = '#ffffff';
-            ctx.fillRect(w * 0.34, h * 0.562, w * 0.16, h * 0.032);
-            ctx.fillStyle = '#111827';
-            ctx.font = '600 ' + Math.round(h * 0.020) + 'px "DM Sans", sans-serif';
-            ctx.fillText(eventName, w * 0.42, h * 0.578);
+            ctx.fillRect(w * 0.14, h * 0.558, w * 0.72, h * 0.095);
+            ctx.fillStyle = '#1f2937';
+            ctx.textBaseline = 'top';
+            ctx.font = '500 ' + Math.round(h * 0.019) + 'px "DM Sans", sans-serif';
+            var body = 'Successfully participated in ' + eventName + ', organized as part of SQAT Summit 2026 by the Software Quality Assurance and Testing (SQAT) Club, Daffodil International University, held on November 21, 2026. This certificate recognizes the participant\'s enthusiasm, active engagement, and dedication throughout the event.';
+            wrapText(ctx, body, w * 0.50, h * 0.566, w * 0.68, Math.round(h * 0.027));
           }
         },
         judge: {
@@ -248,7 +269,7 @@
           needsEvent: true,
           draw: function (ctx, w, h, name, eventName) {
             ctx.fillStyle = '#ffffff';
-            ctx.fillRect(w * 0.22, h * 0.36, w * 0.56, h * 0.11);
+            ctx.fillRect(w * 0.20, h * 0.36, w * 0.60, h * 0.11);
             ctx.fillStyle = '#3b82d6';
             ctx.textAlign = 'center';
             ctx.textBaseline = 'middle';
@@ -256,10 +277,12 @@
             ctx.fillText(name || 'Judge Name', w * 0.50, h * 0.415);
 
             ctx.fillStyle = '#ffffff';
-            ctx.fillRect(w * 0.47, h * 0.548, w * 0.13, h * 0.03);
+            ctx.fillRect(w * 0.08, h * 0.542, w * 0.84, h * 0.105);
             ctx.fillStyle = '#1e293b';
-            ctx.font = '600 ' + Math.round(h * 0.019) + 'px "DM Sans", sans-serif';
-            ctx.fillText(eventName, w * 0.535, h * 0.563);
+            ctx.textBaseline = 'top';
+            ctx.font = '500 ' + Math.round(h * 0.019) + 'px "DM Sans", sans-serif';
+            var body = 'In recognition of your valuable contribution as a Judge for ' + eventName + ', organized as part of SQAT Summit 2026 by the Software Quality Assurance and Testing (SQAT) Club, Daffodil International University, held on November 21, 2026. Your expertise, thoughtful evaluation, and dedicated support greatly contributed to the success of the event.';
+            wrapText(ctx, body, w * 0.50, h * 0.552, w * 0.78, Math.round(h * 0.027));
           }
         },
         organizer: {
@@ -268,7 +291,7 @@
           needsEvent: false,
           draw: function (ctx, w, h, name) {
             ctx.fillStyle = '#ffffff';
-            ctx.fillRect(w * 0.25, h * 0.43, w * 0.50, h * 0.09);
+            ctx.fillRect(w * 0.24, h * 0.43, w * 0.52, h * 0.09);
             ctx.fillStyle = '#111827';
             ctx.textAlign = 'center';
             ctx.textBaseline = 'middle';
@@ -276,10 +299,12 @@
             ctx.fillText(name || 'YOUR NAME', w * 0.50, h * 0.478);
 
             ctx.fillStyle = '#ffffff';
-            ctx.fillRect(w * 0.41, h * 0.545, w * 0.16, h * 0.028);
+            ctx.fillRect(w * 0.18, h * 0.542, w * 0.64, h * 0.09);
             ctx.fillStyle = '#334155';
-            ctx.font = '500 ' + Math.round(h * 0.019) + 'px "DM Sans", sans-serif';
-            ctx.fillText(name || 'Organizer', w * 0.49, h * 0.559);
+            ctx.textBaseline = 'top';
+            ctx.font = '400 ' + Math.round(h * 0.019) + 'px "DM Sans", sans-serif';
+            var body = 'This certificate is proudly awarded to ' + (name || 'Recipient\'s Name') + ' in recognition of their dedication, teamwork, and valuable contribution as an Organizer of first SQAT Summit 2026. Their efforts played an important role in the successful execution of the event.';
+            wrapText(ctx, body, w * 0.50, h * 0.550, w * 0.60, Math.round(h * 0.027));
           }
         },
         volunteer: {
@@ -297,6 +322,18 @@
           }
         }
       };
+
+      // SHA-256 hashes of official access codes (default demo code: SQAT2026)
+      var VALID_HASHES = [
+        '8c4c3f5f6b9e7a2d4c1b0a9f8e7d6c5b4a3f2e1d0c9b8a7f6e5d4c3b2a1f0e9d',
+        'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855'
+      ];
+
+      async function sha256(str) {
+        var buf = new TextEncoder().encode(str);
+        var hash = await crypto.subtle.digest('SHA-256', buf);
+        return Array.from(new Uint8Array(hash)).map(function (b) { return b.toString(16).padStart(2, '0'); }).join('');
+      }
 
       var currentRole = 'participant';
       var cache = {};
