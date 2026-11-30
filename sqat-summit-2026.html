@@ -1,18 +1,25 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0757b8">
-  <meta name="description" content="SQAT Summit 2026 official certificate portal. Select your role, preview your certificate, and download a high-quality PDF.">
+  <meta name="description"
+    content="SQAT Summit 2026 official certificate portal. Select your role, preview your certificate, and download a high-quality PDF.">
   <title>SQAT Summit 2026 | Certificate Portal</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
   <style>
-    .summit-workspace { padding-block: clamp(40px, 6vw, 72px); }
+    .summit-workspace {
+      padding-block: clamp(40px, 6vw, 72px);
+    }
+
     .summit-panel {
       display: grid;
       grid-template-columns: minmax(290px, 390px) minmax(0, 1fr);
@@ -20,13 +27,18 @@
       align-items: start;
       margin-top: 24px;
     }
+
     .summit-controls {
       padding: 4px 0;
       border: 0;
       background: transparent;
       box-shadow: none;
     }
-    .control-group + .control-group { margin-top: 22px; }
+
+    .control-group+.control-group {
+      margin-top: 22px;
+    }
+
     .control-label {
       display: block;
       margin-bottom: 10px;
@@ -36,11 +48,13 @@
       letter-spacing: .04em;
       text-transform: uppercase;
     }
+
     .role-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 10px;
     }
+
     .role-btn {
       padding: 12px 14px;
       border: 1.5px solid var(--line);
@@ -52,14 +66,21 @@
       transition: all .18s ease;
       text-align: center;
     }
-    .role-btn:hover { border-color: var(--blue); background: #eef6ff; }
+
+    .role-btn:hover {
+      border-color: var(--blue);
+      background: #eef6ff;
+    }
+
     .role-btn.is-active {
       border-color: var(--blue);
       background: linear-gradient(135deg, #1470c9, var(--blue));
       color: #fff;
       box-shadow: 0 8px 20px rgba(7, 87, 184, .22);
     }
-    .summit-select, .summit-input {
+
+    .summit-select,
+    .summit-input {
       width: 100%;
       padding: 12px 14px;
       border: 1.5px solid var(--line);
@@ -70,7 +91,12 @@
       outline: none;
       transition: border-color .18s ease;
     }
-    .summit-select:focus, .summit-input:focus { border-color: var(--blue); }
+
+    .summit-select:focus,
+    .summit-input:focus {
+      border-color: var(--blue);
+    }
+
     .download-btn {
       width: 100%;
       margin-top: 24px;
@@ -84,14 +110,24 @@
       box-shadow: 0 12px 28px rgba(7, 87, 184, .25);
       transition: transform .15s ease, opacity .15s ease;
     }
-    .download-btn:hover { transform: translateY(-1px); }
-    .download-btn:disabled { opacity: .55; cursor: not-allowed; transform: none; }
+
+    .download-btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .download-btn:disabled {
+      opacity: .55;
+      cursor: not-allowed;
+      transform: none;
+    }
+
     .preview-card {
       padding: 0;
       border: 0;
       background: transparent;
       box-shadow: none;
     }
+
     .preview-header {
       display: flex;
       align-items: center;
@@ -103,6 +139,7 @@
       text-transform: uppercase;
       letter-spacing: .06em;
     }
+
     .preview-canvas-wrap {
       width: 100%;
       border-radius: 12px;
@@ -110,17 +147,25 @@
       background: #eef4fc;
       border: 1px solid var(--line);
     }
+
     #cert-canvas {
       width: 100%;
       height: auto;
       display: block;
     }
-    .is-hidden { display: none; }
+
+    .is-hidden {
+      display: none;
+    }
+
     @media (max-width: 900px) {
-      .summit-panel { grid-template-columns: 1fr; }
+      .summit-panel {
+        grid-template-columns: 1fr;
+      }
     }
   </style>
 </head>
+
 <body>
   <header class="site-header">
     <div class="shell nav-wrap">
@@ -143,7 +188,8 @@
           <div class="hero-loop-panel">
             <p class="eyebrow"><span class="eyebrow-dot"></span> Welcome to SQAT Summit 2026</p>
             <h1 id="page-title">Claim your<br><em>certificate.</em></h1>
-            <p class="hero-text">Welcome to the official SQAT Summit 2026 credential portal. Select your role, choose your event, preview your certificate, and download it in high-quality PDF.</p>
+            <p class="hero-text">Welcome to the official SQAT Summit 2026 credential portal. Select your role, choose
+              your event, preview your certificate, and download it in high-quality PDF.</p>
             <a class="primary-button home-cta" href="#generator">Get started <span aria-hidden="true">&#8595;</span></a>
           </div>
         </div>
@@ -179,7 +225,8 @@
 
           <div class="control-group">
             <label class="control-label" for="name-input" id="name-label">3. Enter Your Full Name</label>
-            <input class="summit-input" id="name-input" type="text" placeholder="e.g. Sourav Dipto Apu" autocomplete="name">
+            <input class="summit-input" id="name-input" type="text" placeholder="e.g. Sourav Dipto Apu"
+              autocomplete="name">
           </div>
 
           <button type="button" class="download-btn" id="download-pdf">Download High-Quality PDF</button>
@@ -202,11 +249,13 @@
     <div class="shell footer-grid">
       <div class="footer-brand">
         <img src="assets/sqat-logo-transparent.png" alt="SQAT logo">
-        <p>Software Quality Assurance &amp; Testing Club<br>Department of Software Engineering<br>Daffodil International University</p>
+        <p>Software Quality Assurance &amp; Testing Club<br>Department of Software Engineering<br>Daffodil International
+          University</p>
       </div>
       <div class="footer-office">
         <p class="footer-heading">Visit SQAT</p>
-        <p>KT, 6 Floor<br>Software Quality Assurance &amp; Testing Club (SQAT)<br>Department of Software Engineering<br>Daffodil Smart City</p>
+        <p>KT, 6 Floor<br>Software Quality Assurance &amp; Testing Club (SQAT)<br>Department of Software
+          Engineering<br>Daffodil Smart City</p>
       </div>
       <div class="footer-credit">
         <a class="developer-credit" href="https://github.com/TheSourav-001" target="_blank" rel="noopener noreferrer">
@@ -269,12 +318,12 @@
           needsEvent: true,
           draw: function (ctx, w, h, name, eventName) {
             ctx.fillStyle = '#ffffff';
-            ctx.fillRect(w * 0.20, h * 0.36, w * 0.60, h * 0.11);
+            ctx.fillRect(w * 0.20, h * 0.36, w * 0.60, h * 0.132);
             ctx.fillStyle = '#3b82d6';
             ctx.textAlign = 'center';
             ctx.textBaseline = 'middle';
             ctx.font = '700 ' + Math.round(h * 0.068) + 'px "Playfair Display", Georgia, serif';
-            ctx.fillText(name || 'Judge Name', w * 0.50, h * 0.415);
+            ctx.fillText(name || 'Judge Name', w * 0.50, h * 0.425);
 
             ctx.fillStyle = '#ffffff';
             ctx.fillRect(w * 0.08, h * 0.542, w * 0.84, h * 0.105);
@@ -423,4 +472,5 @@
     })();
   </script>
 </body>
+
 </html>
