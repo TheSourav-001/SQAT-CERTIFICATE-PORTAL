@@ -4,12 +4,122 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0757b8">
-  <meta name="description" content="SQAT Summit 2026 event page and certificate archive status.">
+  <meta name="description" content="SQAT Summit 2026 official certificate portal. Select your role, preview your certificate, and download a high-quality PDF.">
   <title>SQAT Summit 2026 | Certificate Portal</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <style>
+    .summit-workspace { padding-block: clamp(40px, 6vw, 72px); }
+    .summit-panel {
+      display: grid;
+      grid-template-columns: minmax(290px, 390px) minmax(0, 1fr);
+      gap: 32px;
+      align-items: start;
+      margin-top: 24px;
+    }
+    .summit-controls {
+      padding: 4px 0;
+      border: 0;
+      background: transparent;
+      box-shadow: none;
+    }
+    .control-group + .control-group { margin-top: 22px; }
+    .control-label {
+      display: block;
+      margin-bottom: 10px;
+      color: var(--ink);
+      font-size: .82rem;
+      font-weight: 700;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+    }
+    .role-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .role-btn {
+      padding: 12px 14px;
+      border: 1.5px solid var(--line);
+      border-radius: 12px;
+      background: #f8fbff;
+      color: var(--ink);
+      font: 600 .9rem "DM Sans", sans-serif;
+      cursor: pointer;
+      transition: all .18s ease;
+      text-align: center;
+    }
+    .role-btn:hover { border-color: var(--blue); background: #eef6ff; }
+    .role-btn.is-active {
+      border-color: var(--blue);
+      background: linear-gradient(135deg, #1470c9, var(--blue));
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(7, 87, 184, .22);
+    }
+    .summit-select, .summit-input {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1.5px solid var(--line);
+      border-radius: 12px;
+      background: #fff;
+      color: var(--ink);
+      font: 500 .95rem "DM Sans", sans-serif;
+      outline: none;
+      transition: border-color .18s ease;
+    }
+    .summit-select:focus, .summit-input:focus { border-color: var(--blue); }
+    .download-btn {
+      width: 100%;
+      margin-top: 24px;
+      padding: 14px 20px;
+      border: 0;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #1470c9, var(--blue));
+      color: #fff;
+      font: 700 .95rem "DM Sans", sans-serif;
+      cursor: pointer;
+      box-shadow: 0 12px 28px rgba(7, 87, 184, .25);
+      transition: transform .15s ease, opacity .15s ease;
+    }
+    .download-btn:hover { transform: translateY(-1px); }
+    .download-btn:disabled { opacity: .55; cursor: not-allowed; transform: none; }
+    .preview-card {
+      padding: 0;
+      border: 0;
+      background: transparent;
+      box-shadow: none;
+    }
+    .preview-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+      font-size: .82rem;
+      font-weight: 700;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: .06em;
+    }
+    .preview-canvas-wrap {
+      width: 100%;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #eef4fc;
+      border: 1px solid var(--line);
+    }
+    #cert-canvas {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .is-hidden { display: none; }
+    @media (max-width: 900px) {
+      .summit-panel { grid-template-columns: 1fr; }
+    }
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -27,40 +137,63 @@
   </header>
 
   <main id="top">
-    <section class="hero shell" aria-labelledby="page-title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-dot"></span> SQAT event archive</p>
-        <h1 id="page-title">SQAT Summit<br><em>2026.</em></h1>
-        <p class="hero-text">The official certificate workspace for SQAT Summit 2026. Certificate records will be available here once the event archive is published.</p>
-        <div class="hero-meta" aria-label="Certificate archive status">
-          <span>Archive being prepared</span>
-          <span class="meta-rule"></span>
-          <span>Guest · Participant · Organizer · Volunteer</span>
-        </div>
-        <a class="primary-button home-cta" href="index.html#events">Back to all events <span aria-hidden="true">&#8592;</span></a>
-      </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="art-ring ring-one"></div>
-        <div class="art-ring ring-two"></div>
-        <div class="art-card home-art-card summit-art-card">
-          <span class="art-check">&#10003;</span>
-          <span class="art-card-label">SQAT SUMMIT</span>
-          <strong>2026<br>Certificate archive</strong>
-          <span class="art-line"></span>
-          <span class="art-small">Official SQAT credentials</span>
+    <section class="hero hero-fill" id="hero" aria-labelledby="page-title">
+      <div class="hero-inner shell">
+        <div class="hero-copy">
+          <div class="hero-loop-panel">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> Welcome to SQAT Summit 2026</p>
+            <h1 id="page-title">Claim your<br><em>certificate.</em></h1>
+            <p class="hero-text">Welcome to the official SQAT Summit 2026 credential portal. Select your role, choose your event, preview your certificate, and download it in high-quality PDF.</p>
+            <a class="primary-button home-cta" href="#generator">Get started <span aria-hidden="true">&#8595;</span></a>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="summit-status">
-      <div class="shell summit-status-card">
-        <span class="summit-status-icon" aria-hidden="true">i</span>
-        <div>
-          <p class="section-kicker">Certificate status</p>
-          <h2>Records are being prepared</h2>
-          <p>Check back soon or contact SQAT if you need help with a Summit certificate.</p>
+    <section class="summit-workspace shell" id="generator" aria-labelledby="generator-title">
+      <div>
+        <p class="section-kicker">SQAT Summit 2026</p>
+        <h2 id="generator-title">Generate &amp; Download Certificate</h2>
+      </div>
+
+      <div class="summit-panel">
+        <div class="summit-controls">
+          <div class="control-group">
+            <span class="control-label">1. Select Your Role</span>
+            <div class="role-grid" role="group" aria-label="Select your role">
+              <button type="button" class="role-btn is-active" data-role="participant">Participant</button>
+              <button type="button" class="role-btn" data-role="judge">Judge</button>
+              <button type="button" class="role-btn" data-role="organizer">Organizer</button>
+              <button type="button" class="role-btn" data-role="volunteer">Volunteer</button>
+            </div>
+          </div>
+
+          <div class="control-group" id="event-group">
+            <label class="control-label" for="event-select">2. Select Event</label>
+            <select class="summit-select" id="event-select">
+              <option value="Logical Bug Hunting">Logical Bug Hunting</option>
+              <option value="AI Prompt Battle">AI Prompt Battle</option>
+              <option value="Project Showcasing">Project Showcasing</option>
+            </select>
+          </div>
+
+          <div class="control-group">
+            <label class="control-label" for="name-input" id="name-label">3. Enter Your Full Name</label>
+            <input class="summit-input" id="name-input" type="text" placeholder="e.g. Sourav Dipto Apu" autocomplete="name">
+          </div>
+
+          <button type="button" class="download-btn" id="download-pdf">Download High-Quality PDF</button>
         </div>
-        <a href="mailto:sqatclub@diu.edu.bd">Contact SQAT <span aria-hidden="true">&#8594;</span></a>
+
+        <div class="preview-card">
+          <div class="preview-header">
+            <span>Live Certificate Preview</span>
+            <span id="preview-role-badge">Participant</span>
+          </div>
+          <div class="preview-canvas-wrap">
+            <canvas id="cert-canvas"></canvas>
+          </div>
+        </div>
       </div>
     </section>
   </main>
@@ -76,9 +209,160 @@
         <p>KT, 6 Floor<br>Software Quality Assurance &amp; Testing Club (SQAT)<br>Department of Software Engineering<br>Daffodil Smart City</p>
       </div>
       <div class="footer-credit">
+        <a class="developer-credit" href="https://github.com/TheSourav-001" target="_blank" rel="noopener noreferrer">
+          <img src="https://github.com/TheSourav-001.png?size=160" alt="Sourav Dipto Apu GitHub profile photo">
+          <span><small>Developed by</small><strong>Sourav Dipto Apu</strong><em>GitHub profile</em></span>
+        </a>
         <p class="copyright">&copy; 2026 SQAT. All rights reserved.</p>
       </div>
     </div>
   </footer>
+
+  <script src="sqat-hero-loop.js" data-target="#hero" data-fill="true" data-captions="false"></script>
+  <script>
+    (function () {
+      var TEMPLATES = {
+        participant: {
+          label: 'Participant',
+          src: 'EVENT/SQAT SUMMIT 2026/PERTICIPENT CERTIFICATE/PERTICIPENT.jpg',
+          needsEvent: true,
+          draw: function (ctx, w, h, name, eventName) {
+            ctx.fillStyle = '#ffffff';
+            ctx.fillRect(w * 0.25, h * 0.44, w * 0.50, h * 0.09);
+            ctx.fillStyle = '#1b47b8';
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.font = '700 ' + Math.round(h * 0.052) + 'px "DM Sans", sans-serif';
+            ctx.fillText(name || 'YOUR NAME', w * 0.50, h * 0.49);
+
+            ctx.fillStyle = '#ffffff';
+            ctx.fillRect(w * 0.34, h * 0.562, w * 0.16, h * 0.032);
+            ctx.fillStyle = '#111827';
+            ctx.font = '600 ' + Math.round(h * 0.020) + 'px "DM Sans", sans-serif';
+            ctx.fillText(eventName, w * 0.42, h * 0.578);
+          }
+        },
+        judge: {
+          label: 'Judge',
+          src: 'EVENT/SQAT SUMMIT 2026/JUDGE CERTIFICATE/JUDGE.jpg',
+          needsEvent: true,
+          draw: function (ctx, w, h, name, eventName) {
+            ctx.fillStyle = '#ffffff';
+            ctx.fillRect(w * 0.22, h * 0.36, w * 0.56, h * 0.11);
+            ctx.fillStyle = '#3b82d6';
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.font = '700 ' + Math.round(h * 0.068) + 'px "Playfair Display", Georgia, serif';
+            ctx.fillText(name || 'Judge Name', w * 0.50, h * 0.415);
+
+            ctx.fillStyle = '#ffffff';
+            ctx.fillRect(w * 0.47, h * 0.548, w * 0.13, h * 0.03);
+            ctx.fillStyle = '#1e293b';
+            ctx.font = '600 ' + Math.round(h * 0.019) + 'px "DM Sans", sans-serif';
+            ctx.fillText(eventName, w * 0.535, h * 0.563);
+          }
+        },
+        organizer: {
+          label: 'Organizer',
+          src: 'EVENT/SQAT SUMMIT 2026/ORGANIZER CERTIFICATE/ORGANIZER.jpg',
+          needsEvent: false,
+          draw: function (ctx, w, h, name) {
+            ctx.fillStyle = '#ffffff';
+            ctx.fillRect(w * 0.25, h * 0.43, w * 0.50, h * 0.09);
+            ctx.fillStyle = '#111827';
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.font = '700 ' + Math.round(h * 0.055) + 'px "DM Sans", sans-serif';
+            ctx.fillText(name || 'YOUR NAME', w * 0.50, h * 0.478);
+
+            ctx.fillStyle = '#ffffff';
+            ctx.fillRect(w * 0.41, h * 0.545, w * 0.16, h * 0.028);
+            ctx.fillStyle = '#334155';
+            ctx.font = '500 ' + Math.round(h * 0.019) + 'px "DM Sans", sans-serif';
+            ctx.fillText(name || 'Organizer', w * 0.49, h * 0.559);
+          }
+        },
+        volunteer: {
+          label: 'Volunteer',
+          src: 'EVENT/SQAT SUMMIT 2026/VOLUNTEER CERTIFICATE/VOLUNTEER.jpg',
+          needsEvent: false,
+          draw: function (ctx, w, h, name) {
+            ctx.fillStyle = '#fcfbf7';
+            ctx.fillRect(w * 0.26, h * 0.32, w * 0.48, h * 0.11);
+            ctx.fillStyle = '#7c9449';
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.font = '600 ' + Math.round(h * 0.072) + 'px "Playfair Display", Georgia, serif';
+            ctx.fillText(name || 'Your Name', w * 0.50, h * 0.378);
+          }
+        }
+      };
+
+      var currentRole = 'participant';
+      var cache = {};
+      var canvas = document.getElementById('cert-canvas');
+      var ctx = canvas.getContext('2d');
+      var eventGroup = document.getElementById('event-group');
+      var eventSelect = document.getElementById('event-select');
+      var nameInput = document.getElementById('name-input');
+      var nameLabel = document.getElementById('name-label');
+      var badge = document.getElementById('preview-role-badge');
+      var downloadBtn = document.getElementById('download-pdf');
+
+      function loadImage(src, cb) {
+        if (cache[src]) return cb(cache[src]);
+        var img = new Image();
+        img.onload = function () { cache[src] = img; cb(img); };
+        img.src = src;
+      }
+
+      function render() {
+        var cfg = TEMPLATES[currentRole];
+        badge.textContent = cfg.label;
+        eventGroup.classList.toggle('is-hidden', !cfg.needsEvent);
+        nameLabel.textContent = (cfg.needsEvent ? '3. ' : '2. ') + 'Enter Your Full Name';
+
+        loadImage(cfg.src, function (img) {
+          canvas.width = img.naturalWidth;
+          canvas.height = img.naturalHeight;
+          ctx.drawImage(img, 0, 0);
+          cfg.draw(ctx, canvas.width, canvas.height, nameInput.value.trim(), eventSelect.value);
+        });
+      }
+
+      document.querySelectorAll('.role-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('.role-btn').forEach(function (b) { b.classList.remove('is-active'); });
+          btn.classList.add('is-active');
+          currentRole = btn.getAttribute('data-role');
+          render();
+        });
+      });
+
+      eventSelect.addEventListener('change', render);
+      nameInput.addEventListener('input', render);
+
+      downloadBtn.addEventListener('click', function () {
+        if (!window.jspdf || !window.jspdf.jsPDF) {
+          alert('PDF library is still loading. Please try again in a moment.');
+          return;
+        }
+        try {
+          var jsPDF = window.jspdf.jsPDF;
+          var w = canvas.width;
+          var h = canvas.height;
+          var pdf = new jsPDF({ orientation: w >= h ? 'landscape' : 'portrait', unit: 'px', format: [w, h], compress: false });
+          var imgData = canvas.toDataURL('image/png');
+          pdf.addImage(imgData, 'PNG', 0, 0, w, h, undefined, 'NONE');
+          var safeName = (nameInput.value.trim() || currentRole).replace(/[^a-z0-9]+/gi, '_');
+          pdf.save(safeName + '_SQAT_Summit_2026_' + currentRole + '.pdf');
+        } catch (err) {
+          alert('Please run this site on a local server or hosted URL (e.g. Vercel / localhost) to export the PDF.');
+        }
+      });
+
+      render();
+    })();
+  </script>
 </body>
 </html>
