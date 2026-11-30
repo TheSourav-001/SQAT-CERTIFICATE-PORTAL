@@ -344,20 +344,41 @@
 
       downloadBtn.addEventListener('click', function () {
         if (!window.jspdf || !window.jspdf.jsPDF) {
-          alert('PDF library is still loading. Please try again in a moment.');
+          alert('PDF library is still loading. Please check your internet connection and try again.');
+          return;
+        }
+        if (!canvas.width || !canvas.height) {
+          alert('Certificate image is still loading. Please wait a second.');
           return;
         }
         try {
+          downloadBtn.disabled = true;
+          downloadBtn.textContent = 'Generating PDF...';
           var jsPDF = window.jspdf.jsPDF;
           var w = canvas.width;
           var h = canvas.height;
-          var pdf = new jsPDF({ orientation: w >= h ? 'landscape' : 'portrait', unit: 'px', format: [w, h], compress: false });
-          var imgData = canvas.toDataURL('image/png');
-          pdf.addImage(imgData, 'PNG', 0, 0, w, h, undefined, 'NONE');
+          var pdf = new jsPDF({
+            orientation: w >= h ? 'landscape' : 'portrait',
+            unit: 'pt',
+            format: [w * 0.75, h * 0.75]
+          });
+          var imgData = canvas.toDataURL('image/jpeg', 0.95);
+          pdf.addImage(imgData, 'JPEG', 0, 0, w * 0.75, h * 0.75);
           var safeName = (nameInput.value.trim() || currentRole).replace(/[^a-z0-9]+/gi, '_');
-          pdf.save(safeName + '_SQAT_Summit_2026_' + currentRole + '.pdf');
+          var blob = pdf.output('blob');
+          var url = URL.createObjectURL(blob);
+          var a = document.createElement('a');
+          a.href = url;
+          a.download = safeName + '_SQAT_Summit_2026_' + currentRole + '.pdf';
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
         } catch (err) {
-          alert('Please run this site on a local server or hosted URL (e.g. Vercel / localhost) to export the PDF.');
+          alert('PDF export failed: ' + (err && err.message ? err.message : err));
+        } finally {
+          downloadBtn.disabled = false;
+          downloadBtn.textContent = 'Download High-Quality PDF';
         }
       });
 
