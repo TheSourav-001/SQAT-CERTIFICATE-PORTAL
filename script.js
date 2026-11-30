@@ -39,10 +39,6 @@
     return `SQAT-CERTIFICATE-${String(sequenceNumber).padStart(2, "0")}`;
   }
 
-  function getVerificationUrl(certificateId) {
-    return `verification.html?certificate=${encodeURIComponent(certificateId)}`;
-  }
-
   function showMessage(type, title, message) {
     const icon = type === "success" ? "&#10003;" : type === "ambiguous" ? "!" : "&#10005;";
     result.innerHTML = `
@@ -115,7 +111,6 @@
           </div>
         </div>
         <div class="result-actions">
-          <a class="action-button verification-action" href="${getVerificationUrl(certificateId)}">Verify certificate</a>
           <a class="action-button primary" href="${certificate.file}" target="_blank" rel="noopener">View certificate</a>
           <a class="action-button secondary" href="${certificate.file}" download>Download certificate</a>
         </div>

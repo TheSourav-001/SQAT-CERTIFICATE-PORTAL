@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0757b8">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="description" content="Official central verification page for SQAT certificates across events and certificate categories.">
+  <title>Official Certificate Verification | SQAT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .central-verification { min-height: 100vh; display: grid; grid-template-rows: auto 1fr auto; background: radial-gradient(circle at 82% 15%, rgba(17,198,229,.13), transparent 26rem), radial-gradient(circle at 10% 78%, rgba(22,166,111,.08), transparent 24rem); }
+    .central-shell { width: min(1080px, calc(100% - 40px)); margin-inline: auto; }
+    .central-header { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-block: 24px; border-bottom: 1px solid rgba(7,87,184,.12); }
+    .central-brand { display: inline-flex; align-items: center; gap: 12px; color: var(--ink); font: 700 .95rem "Space Grotesk", sans-serif; }
+    .central-brand img { width: 68px; height: auto; }
+    .central-official-label { display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; border: 1px solid rgba(22,166,111,.22); border-radius: 999px; color: #11734f; background: rgba(236,251,244,.82); font-size: .68rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+    .central-official-label span { width: 7px; height: 7px; border-radius: 50%; background: var(--green); }
+    .central-main { display: grid; place-items: center; padding-block: clamp(46px, 8vw, 92px); }
+    .official-card { width: min(760px, 100%); padding: clamp(28px, 6vw, 58px); border: 1px solid rgba(255,255,255,.96); border-radius: 26px; background: rgba(255,255,255,.84); box-shadow: 0 30px 85px rgba(12,29,54,.13), inset 0 1px rgba(255,255,255,.98); backdrop-filter: blur(22px) saturate(145%); -webkit-backdrop-filter: blur(22px) saturate(145%); }
+    .official-card-topline { display: flex; align-items: center; gap: 10px; margin-bottom: 24px; color: var(--blue); font-size: .68rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+    .official-card-topline svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+    .official-heading { display: flex; align-items: center; gap: 18px; }
+    .official-seal { display: grid; place-items: center; flex: 0 0 58px; width: 58px; height: 58px; border: 5px solid rgba(22,166,111,.13); border-radius: 50%; color: #fff; background: linear-gradient(145deg,#20bd82,#10905d); box-shadow: 0 10px 25px rgba(22,166,111,.23); font-size: 1.75rem; }
+    .official-heading h1 { font-size: clamp(2rem, 5vw, 3.2rem); }
+    .official-heading h1 em { color: var(--green); font-style: normal; }
+    .official-copy { max-width: 610px; margin: 22px 0 0; color: var(--muted); font-size: .98rem; }
+    .official-details { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; margin: 30px 0 0; }
+    .official-detail { min-height: 102px; padding: 17px 18px; border: 1px solid rgba(7,87,184,.12); border-radius: 14px; background: linear-gradient(145deg,rgba(244,249,255,.9),rgba(255,255,255,.88)); }
+    .official-detail dt { margin-bottom: 6px; color: var(--blue); font-size: .63rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+    .official-detail dd { margin: 0; color: var(--ink); font-size: .88rem; font-weight: 700; }
+    .official-note { display: flex; align-items: flex-start; gap: 10px; margin: 23px 0 0; padding: 15px 17px; border-left: 3px solid #d59a28; border-radius: 0 10px 10px 0; color: #6a5835; background: #fff9eb; font-size: .74rem; }
+    .official-note strong { color: #805c12; }
+    .central-footer { display: flex; justify-content: space-between; gap: 14px; padding-block: 18px; border-top: 1px solid rgba(7,87,184,.12); color: var(--muted); font-size: .7rem; }
+    .central-footer a { color: var(--blue); font-weight: 700; text-decoration: none; }
+    @media (max-width: 600px) {
+      .central-shell { width: min(100% - 30px, 520px); }
+      .central-header { align-items: flex-start; padding-block: 16px; }
+      .central-brand { gap: 8px; font-size: .72rem; }
+      .central-brand img { width: 50px; }
+      .central-official-label { gap: 6px; padding: 7px 9px; font-size: .55rem; }
+      .official-heading { align-items: flex-start; gap: 12px; }
+      .official-seal { flex-basis: 48px; width: 48px; height: 48px; border-width: 4px; font-size: 1.35rem; }
+      .official-details { grid-template-columns: 1fr; gap: 10px; margin-top: 23px; }
+      .official-detail { min-height: 0; }
+      .central-footer { flex-direction: column; gap: 5px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="central-verification">
+    <header class="central-shell central-header">
+      <div class="central-brand">
+        <img src="assets/sqat-logo-transparent.png" alt="SQAT logo">
+        <span>Software Quality Assurance &amp; Testing Club</span>
+      </div>
+      <span class="central-official-label"><span></span> Official SQAT portal</span>
+    </header>
+    <main class="central-shell central-main">
+      <section class="official-card" aria-labelledby="page-title">
+        <p class="official-card-topline">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 19 6v5c0 5-3.2 8-7 10-3.8-2-7-5-7-10V6l7-3Z"></path><path d="m9 12 2 2 4-4"></path></svg>
+          Central certificate verification
+        </p>
+        <div class="official-heading">
+          <span class="official-seal" aria-hidden="true">&#10003;</span>
+          <h1 id="page-title">Officially <em>Verified</em></h1>
+        </div>
+        <p class="official-copy">This is the official SQAT verification page for certificates issued across our events. Certificates for participants, judges, organizers, volunteers, and guests are covered by this central verification portal.</p>
+        <dl class="official-details">
+          <div class="official-detail"><dt>Verification status</dt><dd>Officially verified by SQAT</dd></div>
+          <div class="official-detail"><dt>Event coverage</dt><dd>All official SQAT events</dd></div>
+          <div class="official-detail"><dt>Certificate categories</dt><dd>Participant · Judge · Organizer</dd></div>
+          <div class="official-detail"><dt>Additional categories</dt><dd>Volunteer · Guest · Other official roles</dd></div>
+        </dl>
+        <p class="official-note"><span aria-hidden="true">i</span><span><strong>About this shared QR:</strong> it confirms you are viewing SQAT's official verification portal. Because the same QR is used on every certificate, it does not uniquely identify or validate an individual certificate.</span></p>
+      </section>
+    </main>
+    <footer class="central-shell central-footer">
+      <span>Software Quality Assurance &amp; Testing Club · Daffodil International University</span>
+      <a href="mailto:sqatclub@diu.edu.bd">Questions? Contact SQAT</a>
+    </footer>
+  </div>
+</body>
+</html>
