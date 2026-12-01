@@ -1,8 +1,8 @@
 # SQAT Certificate Portal
 
-Central certificate portal for Software Quality Assurance & Testing Club (SQAT) events at Daffodil International University. Visitors choose an event from the home page and access that event's certificate archive.
+Central certificate portal for Software Quality Assurance & Testing Club (SQAT) events at Daffodil International University. Visitors can search and download certificates from the AI Augmented Software Testing archive or generate a personalized SQAT Summit 2026 certificate.
 
-The portal allows participants to search the official participant list by name, preview their participation certificate, open the original PDF, and download it for their records.
+The portal provides a searchable archive of official workshop PDFs and a separate Summit certificate generator that overlays a name and, where applicable, event details on JPG templates before exporting a PDF.
 
 ## Contents
 
@@ -24,7 +24,7 @@ The portal allows participants to search the official participant list by name, 
 
 ## Overview
 
-This is a static, responsive web application. It has no server-side application, database, API, authentication layer, package manager, or build step. The home page lists event workspaces; the AI Augmented Software Testing event loads its certificate metadata from `certificate-data.js` and documents from the `certificates/` directory.
+This is a static, responsive web application with no server-side application, database, API, authentication layer, package manager, or build step. The home page lists event workspaces. The AI Augmented Software Testing archive loads certificate metadata from `certificate-data.js` and PDFs from `certificates/`; the SQAT Summit 2026 page generates personalized PDFs in the browser from its JPG templates.
 
 The current distribution contains **409 deployable AI Augmented Software Testing certificates**:
 
@@ -33,7 +33,7 @@ The current distribution contains **409 deployable AI Augmented Software Testing
 - `EVENT/AI Augmented Software Testing/3. CERTIFICATE/`: 110 source certificates
 - `certificates/`: 409 deployable certificate PDFs
 
-`EVENT/SQAT SUMMIT 2026/` contains the event's certificate-category folders. Its certificate archive will become available when certificate files and registry data are added.
+`EVENT/SQAT SUMMIT 2026/` contains the JPG templates used by the role-based certificate generator. The Summit page currently generates certificates for participants, judges, organizers, and volunteers; it does not yet provide registry-based certificate lookup.
 
 ## Features
 
@@ -46,6 +46,9 @@ The current distribution contains **409 deployable AI Augmented Software Testing
 - Inline PDF certificate preview
 - Open-in-new-tab certificate viewing
 - Direct certificate download
+- Role-based SQAT Summit certificate previews for participants, judges, organizers, and volunteers
+- Participant and judge event selection, with names and applicable event details rendered over JPG templates
+- Personalized SQAT Summit certificates exported as PDF in the browser
 - One central official-verification page and QR code shared across events and certificate categories
 - Clear empty-input, loading, and not-found states
 - Keyboard-focus styles and semantic labels
@@ -57,10 +60,13 @@ The current distribution contains **409 deployable AI Augmented Software Testing
 - HTML5
 - CSS3 with responsive media queries and custom properties
 - Vanilla JavaScript using standard browser APIs
+- Canvas 2D API to draw JPG templates, mask template text where needed, and render names and width-wrapped certificate text without changing source images
+- jsPDF, loaded from a CDN, to export the Summit canvas preview as a PDF
+- PDF.js, loaded from a CDN, to render searchable archive PDFs in the browser
 - A plain JavaScript file for the decorative hero animation
-- Static PDF files
-- Google Fonts: DM Sans and Space Grotesk
-- No external JavaScript framework or runtime dependency
+- Static PDF files for the searchable archive and JPG templates for Summit certificate generation
+- Google Fonts: DM Sans, Space Grotesk, and Playfair Display
+- No external JavaScript framework or build step; PDF.js, jsPDF, and Google Fonts are loaded from CDNs
 
 ## Project structure
 
@@ -68,7 +74,7 @@ The current distribution contains **409 deployable AI Augmented Software Testing
 SQAT PORTAL/
 ├── index.html                 # Central home page and event selector
 ├── ai-augmented-software-testing.html # Event-specific certificate search and downloads
-├── sqat-summit-2026.html      # Summit event page and archive status
+├── sqat-summit-2026.html      # Role-based Summit certificate generator and PDF export
 ├── style.css                  # Layout, visual design, and responsive styles
 ├── sqat-hero-loop.js          # SVG/CSS hero animation and responsive fill mount
 ├── script.js                  # Search, result states, preview, and download links
@@ -80,7 +86,7 @@ SQAT PORTAL/
 ├── QR CODE/                   # Central verification QR image for certificates
 ├── EVENT/
 │   ├── AI Augmented Software Testing/ # Workshop source certificates
-│   └── SQAT SUMMIT 2026/       # Summit certificate-category folders
+│   └── SQAT SUMMIT 2026/       # JPG templates for the Summit certificate generator
 ├── ORGANIZATION LOGO/         # Source organisation logo asset
 ├── LICENSE                    # Project licensing terms
 └── README.md                  # Project documentation
@@ -93,7 +99,7 @@ For local development, install one of the following:
 - Python 3.x, or
 - Any static-file HTTP server
 
-No `npm install`, dependency installation, compilation, or environment variable is required.
+No `npm install`, local dependency installation, compilation, or environment variable is required. An internet connection is needed to load CDN-hosted PDF.js, jsPDF, and Google Fonts.
 
 ## Run locally
 
@@ -109,23 +115,22 @@ Then open:
 http://localhost:4173
 ```
 
-Use an HTTP server instead of opening `index.html` directly with a `file://` URL. Serving the project over HTTP ensures that the browser can load the JavaScript files and embedded PDF resources consistently.
+Use an HTTP server instead of opening `index.html` directly with a `file://` URL. Serving the project over HTTP ensures that the browser can load the JavaScript files and certificate resources consistently. Keep an internet connection available for CDN-hosted libraries and fonts.
 
 To stop the server, return to PowerShell and press `Ctrl+C`.
 
 ## How to use
 
-1. Open the portal home page.
-2. Select the event shown on the certificate.
-3. Enter the participant's full name on the event's certificate page.
-4. Review the certificate in the embedded preview.
-5. Select **View certificate** to open the PDF or **Download certificate** to save it.
+1. Open the portal home page and select the event shown on the certificate.
+2. For AI Augmented Software Testing, enter the participant's full name and review the matching PDF preview.
+3. For SQAT Summit 2026, select a role, choose an event if prompted, enter the full name, and review the live certificate preview.
+4. Select **View certificate** or **Download certificate** for an archived PDF, or **Download High-Quality PDF** to export a Summit certificate.
 
-For the best result, use the spelling shown on the certificate. Letter case and repeated spaces do not affect matching.
+For archive lookup, use the spelling shown on the certificate; letter case and repeated spaces do not affect matching. The Summit generator renders the entered name and does not search a participant registry.
 
 ## How certificate search works
 
-At page load, `certificate-data.js` creates `window.certificateIndex`. Each record contains:
+The name-search workflow is for the AI Augmented Software Testing archive. At page load, `certificate-data.js` creates `window.certificateIndex`. Each record contains:
 
 ```javascript
 {
@@ -144,20 +149,22 @@ When a participant submits a name, `script.js`:
 5. Collapses repeated whitespace.
 6. Compares the result with `normalizedName`.
 
-The search is performed in the browser against the locally loaded index. No participant name is sent to a server by this project. If more than one record has the same normalised name, the current implementation displays the first matching record in the index.
+The search is performed in the browser against the locally loaded index. No participant name is sent to a server by this project. If more than one record has the same normalised name, the current implementation displays the first matching record in the index. The SQAT Summit page is a separate generator: it draws entered names and selected event details onto a certificate template and does not perform registry lookup.
 
 ## Managing certificates
 
 ### Add an event
 
 1. Create the event's source folder under `EVENT/`.
-2. Add its certificate PDFs and a matching participant registry.
+2. Add its certificate PDFs and a matching participant registry for a searchable archive. For a browser-based generator, add the JPG templates and implement the corresponding event page.
 3. Add an event card to `index.html` and link it to an event-specific page.
 4. Keep each event's certificate files and metadata separate. The central verification QR stays the same between events.
 
-The AI Augmented Software Testing event is currently connected to the search page. The SQAT Summit 2026 folder is present, but its certificate categories are empty; add its certificate data before enabling its archive link.
+The AI Augmented Software Testing event is connected to the searchable PDF archive. The SQAT Summit 2026 page currently generates certificates from role-specific JPG templates; registry-based lookup for Summit certificates is not implemented.
 
 ### Add a certificate
+
+These steps apply to certificates in the searchable PDF archive. Summit certificates are generated from JPG templates on the Summit page and are not added to `certificate-data.js` by this workflow.
 
 1. Copy the PDF into `certificates/`.
 2. Give the file a unique filename. A numeric prefix is recommended for consistency, for example:
@@ -238,9 +245,9 @@ QR CODE/
 
 - Confirm that `index.html` is at the published root.
 - Confirm that `certificate-data.js` loads before `script.js`.
-- Confirm that the `assets/` and `certificates/` directories are included in the deployment.
+- Confirm that the `assets/`, `certificates/`, and `EVENT/` directories, including Summit JPG templates, are included in the deployment.
 - Test a known participant name on the deployed URL.
-- Test both PDF preview and download on desktop and mobile browsers.
+- Test archive PDF preview and download, plus Summit certificate preview and PDF export, on desktop and mobile browsers.
 - Verify that the support email and telephone links are current.
 
 ## Troubleshooting
@@ -255,23 +262,23 @@ Check the spelling, then compare the submitted name with the `name` and `normali
 
 ### The preview does not load
 
-Check that the PDF exists under `certificates/`, that its filename matches the index entry, and that the hosting provider serves PDF files. Some browser privacy settings or extensions may also block embedded PDF viewers; use **View certificate** as a fallback.
+For an archive certificate, check that the PDF exists under `certificates/`, that its filename matches the index entry, and that the hosting provider serves PDF files. For a Summit certificate, check that the selected role's JPG template exists at the path used by `sqat-summit-2026.html`. Some browser privacy settings or extensions may also block embedded PDF viewers; use **View certificate** as a fallback for archive PDFs.
 
 ### Download opens instead of saving
 
-The `download` attribute is controlled by the browser and hosting environment. If the PDF opens in a new tab, use the browser's built-in download control.
+The `download` attribute is controlled by the browser and hosting environment. If an archive PDF opens in a new tab, use the browser's built-in download control. If Summit PDF export does not start, check the browser console and confirm that the jsPDF CDN resource loaded.
 
 ## Privacy and security
 
 This is a public static certificate portal. Certificate PDFs placed in `certificates/` are publicly accessible to anyone who knows or discovers their URL. Do not upload confidential documents or personal information that is not intended for public distribution.
 
-The portal performs name matching locally in the browser and does not include analytics, authentication, or a backend service. Review certificate content and contact details before every public deployment.
+The portal performs archive name matching locally in the browser; Summit names are also rendered locally onto the selected certificate template. Neither workflow includes analytics, authentication, or a backend service. Review certificate content and contact details before every public deployment.
 
 The same central QR code can be used on certificates for every event and category. It opens the official SQAT verification page, which confirms the QR points to SQAT's portal; it does not independently identify or validate a specific certificate. The page is not linked from site navigation, but the static site cannot prevent direct access to its URL.
 
 ## Accessibility and compatibility
 
-The interface uses semantic headings, form labels, descriptive image text, live result messaging, visible keyboard-focus states, and a reduced-motion media query. PDF preview support depends on the browser's built-in PDF viewer. Current browsers with JavaScript enabled are required for certificate lookup.
+The interface uses semantic headings, form labels, descriptive image text, live result messaging, visible keyboard-focus states, and a reduced-motion media query. Current browsers with JavaScript enabled are required. Archive PDF preview and Summit PDF export use CDN-hosted libraries and therefore require access to those resources; the archive also requires a browser that supports the embedded PDF viewer.
 
 ## Credits
 
