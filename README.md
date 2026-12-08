@@ -1,8 +1,8 @@
 # SQAT Certificate Portal
 
-Central certificate portal for Software Quality Assurance & Testing Club (SQAT) events at Daffodil International University. Visitors can search and download certificates from the AI Augmented Software Testing archive or generate a personalized SQAT Summit 2026 certificate.
+Central certificate portal for Software Quality Assurance & Testing Club (SQAT) events at Daffodil International University. Visitors can search and download certificates from event-specific archives or generate a personalized SQAT Summit 2026 certificate.
 
-The portal provides a searchable archive of official workshop PDFs and a separate Summit certificate generator that overlays a name and, where applicable, event details on JPG templates before exporting a PDF.
+The portal provides searchable workshop certificate archives, including name-and-student-ID verification for AI-Driven QA Bootcamp and Empowering Future Testers, and a separate Summit certificate generator.
 
 ## Contents
 
@@ -24,7 +24,7 @@ The portal provides a searchable archive of official workshop PDFs and a separat
 
 ## Overview
 
-This is a static, responsive web application with no server-side application, database, API, authentication layer, package manager, or build step. The home page lists event workspaces. The AI Augmented Software Testing archive loads certificate metadata from `certificate-data.js` and PDFs from the event's certificate folders; the SQAT Summit 2026 page generates personalized PDFs in the browser from its JPG templates.
+This is a static, responsive web application with no server-side application, database, API, authentication layer, package manager, or build step. The home page lists event workspaces. The AI Augmented Software Testing archive loads certificate metadata from `certificate-data.js` and PDFs from the event's certificate folders. AI-Driven QA Bootcamp and Empowering Future Testers verify participants against `event-certificate-data.js`, then render and export personalized certificates in the browser. The SQAT Summit 2026 page generates certificates from its JPG templates.
 
 The current distribution contains **409 deployable AI Augmented Software Testing certificates**:
 
@@ -43,6 +43,8 @@ The current distribution contains **409 deployable AI Augmented Software Testing
 - Participant-name certificate lookup
 - Case-insensitive name matching
 - Normalisation of extra spaces and `.`, `_`, and `-` separators
+- Full-name and student-ID verification for AI-Driven QA Bootcamp and Empowering Future Testers
+- Responsive certificate previews and personalized PDF downloads for verified workshop participants
 - Inline PDF certificate preview
 - Open-in-new-tab certificate viewing
 - Direct certificate download
@@ -60,11 +62,12 @@ The current distribution contains **409 deployable AI Augmented Software Testing
 - HTML5
 - CSS3 with responsive media queries and custom properties
 - Vanilla JavaScript using standard browser APIs
-- Canvas 2D API to draw JPG templates, mask template text where needed, and render names and width-wrapped certificate text without changing source images
-- jsPDF, loaded from a CDN, to export the Summit canvas preview as a PDF
+- Canvas 2D API to draw JPG templates and render names and width-wrapped certificate text without changing source images
+- jsPDF, loaded from a CDN, to export certificate canvases as PDFs
 - PDF.js, loaded from a CDN, to render searchable archive PDFs in the browser
 - A plain JavaScript file for the decorative hero animation
 - Static PDF files for the searchable archive and JPG templates for Summit certificate generation
+- Static registration data and optimized JPG templates for the two name-and-ID verified workshop archives
 - Google Fonts: DM Sans, Space Grotesk, and Playfair Display
 - No external JavaScript framework or build step; PDF.js, jsPDF, and Google Fonts are loaded from CDNs
 
@@ -74,14 +77,19 @@ The current distribution contains **409 deployable AI Augmented Software Testing
 SQAT PORTAL/
 ├── index.html                 # Central home page and event selector
 ├── ai-augmented-software-testing.html # Event-specific certificate search and downloads
+├── event-certificate.html     # Name-and-ID lookup for two workshop certificate archives
 ├── sqat-summit-2026.html      # Role-based Summit certificate generator and PDF export
 ├── style.css                  # Layout, visual design, and responsive styles
 ├── sqat-hero-loop.js          # SVG/CSS hero animation and responsive fill mount
 ├── script.js                  # Search, result states, preview, and download links
 ├── certificate-data.js        # Search index for participant names and PDF paths
+├── event-certificate-data.js  # Registration name and student-ID records for two events
+├── event-certificate.js       # Workshop registration matching, preview, and PDF export
 ├── certificate-verification-<token>.html # Central official SQAT verification page (QR target)
 ├── assets/
+│   ├── event-certificates/    # Optimized certificate templates
 │   └── sqat-logo.png          # Logo used by the deployed portal
+├── Workshop/                  # Source registration workbooks and certificate templates
 ├── QR CODE/                   # Central verification QR image for certificates
 ├── EVENT/
 │   ├── AI Augmented Software Testing/
@@ -125,8 +133,9 @@ To stop the server, return to PowerShell and press `Ctrl+C`.
 
 1. Open the portal home page and select the event shown on the certificate.
 2. For AI Augmented Software Testing, enter the participant's full name and review the matching PDF preview.
-3. For SQAT Summit 2026, select a role, choose an event if prompted, enter the full name, and review the live certificate preview.
-4. Select **View certificate** or **Download certificate** for an archived PDF, or **Download High-Quality PDF** to export a Summit certificate.
+3. For AI-Driven QA Bootcamp or Empowering Future Testers, enter the full name and student ID used during registration. Name matching ignores letter case; both details must match the registration record.
+4. For SQAT Summit 2026, select a role, choose an event if prompted, enter the full name, and review the live certificate preview.
+5. Select **View certificate** or **Download certificate** for an archived PDF, **Download PDF** for a verified workshop certificate, or **Download High-Quality PDF** to export a Summit certificate.
 
 For archive lookup, use the spelling shown on the certificate; letter case and repeated spaces do not affect matching. The Summit generator renders the entered name and does not search a participant registry.
 
@@ -152,6 +161,10 @@ When a participant submits a name, `script.js`:
 6. Compares the result with `normalizedName`.
 
 The search is performed in the browser against the locally loaded index. No participant name is sent to a server by this project. If more than one record has the same normalised name, the current implementation displays the first matching record in the index. The SQAT Summit page is a separate generator: it draws entered names and selected event details onto a certificate template and does not perform registry lookup.
+
+### Name-and-ID workshop archives
+
+The AI-Driven QA Bootcamp and Empowering Future Testers cards open `event-certificate.html` with an event-specific query value. Visitors must scroll through and acknowledge the instructions before the name and student-ID form is revealed. `event-certificate-data.js` contains each event's registration names and student IDs, sourced from the corresponding Excel workbook under `Workshop/`. The page matches the complete name and student ID together; name and ID matching ignore letter case and surrounding whitespace. After a match, `event-certificate.js` draws the participant name in a simple sans-serif font onto the cleaned event template, shows a preview, and exports an A4 landscape PDF in the browser.
 
 ## Managing certificates
 
@@ -237,7 +250,11 @@ certificate-verification-<token>.html
 style.css
 script.js
 certificate-data.js
+event-certificate.html
+event-certificate.js
+event-certificate-data.js
 assets/
+  event-certificates/
 EVENT/
   AI Augmented Software Testing/
     1. CERTIFICATE/
@@ -250,8 +267,10 @@ QR CODE/
 
 - Confirm that `index.html` is at the published root.
 - Confirm that `certificate-data.js` loads before `script.js`.
-- Confirm that the `assets/`, `EVENT/`, and `QR CODE/` directories, including all workshop certificate PDFs and Summit JPG templates, are included in the deployment.
+- Confirm that `event-certificate-data.js` loads before `event-certificate.js`.
+- Confirm that the `assets/`, `assets/event-certificates/`, `EVENT/`, and `QR CODE/` directories, including all certificate templates and PDFs, are included in the deployment.
 - Test a known participant name on the deployed URL.
+- Test a correct name/ID pair and a mismatched pair for each new workshop archive.
 - Test archive PDF preview and download, plus Summit certificate preview and PDF export, on desktop and mobile browsers.
 - Verify that the support email and telephone links are current.
 
@@ -265,6 +284,8 @@ Make sure the project is running through an HTTP server. The home page does not 
 
 Check the spelling, then compare the submitted name with the `name` and `normalizedName` fields in `certificate-data.js`. Also confirm that the PDF path is correct and URL-encoded.
 
+For AI-Driven QA Bootcamp or Empowering Future Testers, check the full registered name and student ID together and confirm that the event link has the correct `event` query value.
+
 ### The preview does not load
 
 For an archive certificate, check that the PDF exists under one of the three `EVENT/AI Augmented Software Testing/` certificate folders, that its filename and folder match the index entry, and that the hosting provider serves PDF files. For a Summit certificate, check that the selected role's JPG template exists at the path used by `sqat-summit-2026.html`. Some browser privacy settings or extensions may also block embedded PDF viewers; use **View certificate** as a fallback for archive PDFs.
@@ -275,9 +296,9 @@ The `download` attribute is controlled by the browser and hosting environment. I
 
 ## Privacy and security
 
-This is a public static certificate portal. Certificate PDFs placed in the event folders are publicly accessible to anyone who knows or discovers their URL. Do not upload confidential documents or personal information that is not intended for public distribution.
+This is a public static certificate portal. Certificate PDFs placed in the event folders are publicly accessible to anyone who knows or discovers their URL. Registration names and student IDs in `event-certificate-data.js` are also delivered to every browser that opens the new workshop archive pages. Source Excel files under `Workshop/` are not needed at runtime; exclude them from the published site unless they are intended to be public.
 
-The portal performs archive name matching locally in the browser; Summit names are also rendered locally onto the selected certificate template. Neither workflow includes analytics, authentication, or a backend service. Review certificate content and contact details before every public deployment.
+The portal performs archive name and ID matching locally in the browser; Summit names are also rendered locally onto the selected certificate template. These workflows include no analytics, authentication, or backend service. Review certificate content and contact details before every public deployment.
 
 The same central QR code can be used on certificates for every event and category. It opens the official SQAT verification page, which confirms the QR points to SQAT's portal; it does not independently identify or validate a specific certificate. The page is not linked from site navigation, but the static site cannot prevent direct access to its URL.
 

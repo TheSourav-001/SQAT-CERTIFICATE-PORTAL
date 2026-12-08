@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0757b8">
+  <meta name="description" content="Verify your event registration and preview or download your SQAT workshop certificate.">
+  <title>Find Your Event Certificate | SQAT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell nav-wrap">
+      <a class="brand" href="index.html" aria-label="SQAT Certificate Portal home">
+        <img src="assets/sqat-logo-transparent.png" alt="SQAT logo">
+        <span>Certificate Portal</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#events">Select event</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <p id="event-unavailable" class="event-unavailable shell" role="alert" hidden>
+      This event certificate page is unavailable. Please return to the <a href="index.html#events">event list</a> and select an event.
+    </p>
+    <section class="hero hero-fill event-cert-hero" id="event-hero" aria-labelledby="event-title" hidden>
+      <div class="hero-inner shell">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Official SQAT certificate archive</p>
+          <h1 id="event-title"></h1>
+          <p class="hero-text" id="event-description"></p>
+          <div class="hero-meta" aria-label="Event details">
+            <span id="event-date"></span>
+            <span class="meta-rule"></span>
+            <span>SQAT &middot; DIU</span>
+          </div>
+          <a class="primary-button home-cta" href="#certificate-instructions">Find my certificate <span aria-hidden="true">&#8595;</span></a>
+        </div>
+        <figure class="event-template-card">
+          <figcaption>Official certificate design</figcaption>
+          <img id="event-template-image" alt="Certificate design for this event" decoding="async">
+        </figure>
+      </div>
+    </section>
+
+    <section class="event-instructions-section shell" id="certificate-instructions" aria-labelledby="instructions-heading" hidden>
+      <div class="event-instructions-card">
+        <div class="section-intro">
+          <p class="section-kicker">Before you begin</p>
+          <h2 id="instructions-heading">Read the certificate instructions</h2>
+          <p>Review the steps below before entering your details.</p>
+        </div>
+        <div class="event-instructions-scroll" id="instruction-scroll" tabindex="0" aria-label="Certificate lookup instructions">
+          <ol>
+            <li>Use the complete name you provided when registering for this exact event. Do not shorten or leave out any part of your name.</li>
+            <li>Uppercase and lowercase letters do not matter. Your full name's spelling and order must match the registration record.</li>
+            <li>Enter the student ID you used for registration. Include every digit, including any leading zeroes.</li>
+            <li>Your full name and student ID must both match. Partial names or a name paired with a different ID will not find a certificate.</li>
+            <li>When both details match, your personalized certificate preview will appear. Check it before downloading the PDF.</li>
+            <li>Make sure you opened the page for the same event you registered for.</li>
+          </ol>
+        </div>
+        <p class="event-instructions-status" id="instruction-scroll-status" aria-live="polite">Scroll through the instructions to continue.</p>
+        <label class="event-instructions-acknowledgment">
+          <input id="instruction-acknowledged" type="checkbox" disabled>
+          I have read and understand these instructions.
+        </label>
+        <button class="primary-button event-continue-button" id="continue-to-lookup" type="button" disabled>
+          Continue to certificate lookup <span aria-hidden="true">&#8594;</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="event-certificate-lookup shell" id="certificate-lookup" aria-labelledby="lookup-heading" hidden>
+      <div class="section-intro">
+        <p class="section-kicker">Certificate lookup</p>
+        <h2 id="lookup-heading">Find your certificate</h2>
+        <p>Enter your full name and student ID as used during registration for this event. Both details must match the registration record.</p>
+      </div>
+
+      <div class="event-lookup-card">
+        <form id="event-certificate-form" novalidate>
+          <div class="event-certificate-fields">
+            <div class="event-certificate-field">
+              <label for="participant-name">Your full name</label>
+              <input id="participant-name" name="name" type="text" autocomplete="name" placeholder="Enter your full registered name" required>
+            </div>
+            <div class="event-certificate-field">
+              <label for="student-id">Student ID</label>
+              <input id="student-id" name="studentId" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Enter your student ID" required>
+            </div>
+          </div>
+          <button class="primary-button event-find-button" id="find-certificate" type="submit" disabled>Find certificate <span aria-hidden="true">&#8594;</span></button>
+        </form>
+        <p class="event-lookup-error" id="lookup-error" role="alert" hidden></p>
+      </div>
+
+      <section class="event-certificate-result" id="certificate-result" aria-labelledby="certificate-result-heading" aria-live="polite" hidden>
+        <div class="event-result-heading">
+          <div>
+            <p class="section-kicker">Certificate verified</p>
+            <h2 id="certificate-result-heading">Your certificate is ready</h2>
+            <p id="certificate-result-name"></p>
+          </div>
+          <button class="primary-button event-download-button" id="download-certificate" type="button" disabled>Download PDF</button>
+        </div>
+        <div class="event-certificate-preview">
+          <canvas id="certificate-preview" aria-label="Personalized certificate preview"></canvas>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div class="footer-brand">
+        <img src="assets/sqat-logo-transparent.png" alt="SQAT logo">
+        <p>Software Quality Assurance &amp; Testing Club<br>Department of Software Engineering<br>Daffodil International University</p>
+      </div>
+      <div class="footer-office">
+        <p class="footer-heading">Visit SQAT</p>
+        <p>KT, 6 Floor<br>Software Quality Assurance &amp; Testing Club (SQAT)<br>Department of Software Engineering<br>Daffodil Smart City</p>
+      </div>
+      <div class="footer-credit">
+        <p class="copyright">&copy; 2026 SQAT. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="event-certificate-data.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="event-certificate.js"></script>
+</body>
+</html>
