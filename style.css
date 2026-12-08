@@ -279,3 +279,14 @@ button { font: inherit; }
   .hero-fill h1 { font-size: clamp(1.55rem, 7.5vw, 1.95rem); }
   .hero-fill .hero-text { font-size: .84rem; }
 }
+.event-card-redirect { border-top: 3px solid var(--blue); }
+.summit-portal-status { color: var(--blue); }
+.summit-portal-status > span { background: var(--blue); box-shadow: 0 0 0 4px rgba(7, 87, 184, .12); }
+.event-card-redirect .event-card-description { margin: 14px 0 14px; }
+.event-card-support { margin: 0 0 22px; padding: 11px 14px; border: 1px solid rgba(7, 87, 184, .14); border-left: 3px solid var(--blue); border-radius: 0 10px 10px 0; background: rgba(235, 247, 255, .68); color: var(--ink); font-size: .79rem; line-height: 1.5; }
+.inline-portal-link { color: var(--blue); font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+.inline-portal-link:hover, .inline-portal-link:focus-visible { color: var(--blue-dark); }
+.event-card-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin-top: auto; }
+.event-card-actions .event-card-link { margin-top: 0; }
+.event-card-secondary-link { color: var(--muted); font-size: .76rem; font-weight: 700; text-decoration: none; transition: color .2s ease; }
+.event-card-secondary-link:hover, .event-card-secondary-link:focus-visible { color: var(--blue); text-decoration: underline; }

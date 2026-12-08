@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0757b8">
   <meta name="description"
-    content="SQAT Summit 2026 official certificate portal. Select your role, preview your certificate, and download a high-quality PDF.">
+    content="SQAT Summit 2026 certificate portal notice. Self-service downloads on this page are disabled; visit sqat.site to download all SQAT Summit 2026 certificates.">
   <title>SQAT Summit 2026 | Certificate Portal</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -158,9 +158,109 @@
       display: none;
     }
 
+    .summit-notice-card {
+      margin-top: 24px;
+      padding: clamp(24px, 4vw, 38px);
+      border: 1px solid rgba(255, 255, 255, .96);
+      border-top: 3px solid var(--blue);
+      border-radius: 22px;
+      background: linear-gradient(135deg, rgba(255, 255, 255, .88), rgba(226, 243, 255, .72));
+      box-shadow: var(--shadow), inset 0 1px rgba(255, 255, 255, .98);
+      backdrop-filter: blur(18px) saturate(140%);
+      -webkit-backdrop-filter: blur(18px) saturate(140%);
+    }
+
+    .summit-notice-top {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .summit-notice-icon {
+      display: grid;
+      place-items: center;
+      flex: 0 0 44px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      color: #fff;
+      background: linear-gradient(135deg, #1470c9, var(--blue));
+      font: 700 1.1rem "Space Grotesk", sans-serif;
+      box-shadow: 0 10px 22px rgba(7, 87, 184, .2);
+    }
+
+    .summit-notice-badge {
+      display: inline-block;
+      margin-bottom: 8px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      color: var(--blue);
+      background: #e6f2ff;
+      font-size: .68rem;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .summit-notice-top h3 {
+      margin: 0;
+      font: 700 clamp(1.25rem, 2.4vw, 1.7rem)/1.2 "Space Grotesk", sans-serif;
+      letter-spacing: -.03em;
+      color: var(--ink);
+    }
+
+    .summit-notice-body {
+      margin: 18px 0 0;
+      color: var(--muted);
+      font-size: .98rem;
+      max-width: 68ch;
+      line-height: 1.65;
+    }
+
+    .summit-notice-support {
+      margin-top: 20px;
+      padding: 15px 18px;
+      border: 1px solid rgba(7, 87, 184, .14);
+      border-left: 4px solid var(--blue);
+      border-radius: 0 14px 14px 0;
+      background: rgba(255, 255, 255, .78);
+    }
+
+    .summit-notice-support strong {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--ink);
+      font-family: "Space Grotesk", sans-serif;
+      font-size: .88rem;
+    }
+
+    .summit-notice-support p {
+      margin: 0;
+      color: var(--muted);
+      font-size: .88rem;
+    }
+
+    .summit-notice-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
     @media (max-width: 900px) {
       .summit-panel {
         grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .summit-notice-top {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .summit-notice-actions .action-button {
+        flex: 1 1 100%;
       }
     }
   </style>
@@ -186,11 +286,12 @@
       <div class="hero-inner shell">
         <div class="hero-copy">
           <div class="hero-loop-panel">
-            <p class="eyebrow"><span class="eyebrow-dot"></span> Welcome to SQAT Summit 2026</p>
-            <h1 id="page-title">Claim your<br><em>certificate.</em></h1>
-            <p class="hero-text">Welcome to the official SQAT Summit 2026 credential portal. Select your role, choose
-              your event, preview your certificate, and download it in high-quality PDF.</p>
-            <a class="primary-button home-cta" href="#generator">Get started <span aria-hidden="true">&#8595;</span></a>
+            <p class="eyebrow"><span class="eyebrow-dot"></span> SQAT Summit 2026 · Portal Notice</p>
+            <h1 id="page-title">Download your<br><em>certificate.</em></h1>
+            <p class="hero-text">Self-service certificate generation on this page has been turned off. For all SQAT
+              Summit 2026 certificates, please visit the official <strong>sqat.site</strong> portal to download yours.</p>
+            <a class="primary-button home-cta" href="https://sqat.site" target="_blank" rel="noopener noreferrer">Visit
+              sqat.site Portal <span aria-hidden="true">&#8594;</span></a>
           </div>
         </div>
       </div>
@@ -199,10 +300,36 @@
     <section class="summit-workspace shell" id="generator" aria-labelledby="generator-title">
       <div>
         <p class="section-kicker">SQAT Summit 2026</p>
-        <h2 id="generator-title">Generate &amp; Download Certificate</h2>
+        <h2 id="generator-title">Certificate Download Notice</h2>
       </div>
 
-      <div class="summit-panel">
+      <div class="summit-notice-card" role="region" aria-labelledby="summit-notice-heading">
+        <div class="summit-notice-top">
+          <span class="summit-notice-icon" aria-hidden="true">i</span>
+          <div>
+            <span class="summit-notice-badge">Downloads moved to sqat.site</span>
+            <h3 id="summit-notice-heading">Certificate generation here has been turned off</h3>
+          </div>
+        </div>
+        <p class="summit-notice-body">
+          For downloads of all <strong>SQAT Summit 2026</strong> certificates (Participant, Judge, Organizer, and
+          Volunteer), kindly visit the <a class="inline-portal-link" href="https://sqat.site" target="_blank"
+            rel="noopener noreferrer">sqat.site</a> portal to download your certificate.
+        </p>
+        <div class="summit-notice-support">
+          <strong>Need assistance?</strong>
+          <p>If you face any issue while accessing or downloading your certificate, kindly contact via email: <a
+              class="inline-portal-link" href="mailto:sabbir@bdbots.org">sabbir@bdbots.org</a></p>
+        </div>
+        <div class="summit-notice-actions">
+          <a class="action-button primary" href="https://sqat.site" target="_blank" rel="noopener noreferrer">Visit
+            sqat.site Portal &#8594;</a>
+          <a class="action-button secondary" href="mailto:sabbir@bdbots.org">Email sabbir@bdbots.org</a>
+          <a class="action-button verification-action" href="index.html#events">Back to Find your certificate</a>
+        </div>
+      </div>
+
+      <div class="summit-panel is-hidden" hidden aria-hidden="true">
         <div class="summit-controls">
           <div class="control-group">
             <span class="control-label">1. Select Your Role</span>
@@ -229,7 +356,7 @@
               autocomplete="name">
           </div>
 
-          <button type="button" class="download-btn" id="download-pdf">Download High-Quality PDF</button>
+          <button type="button" class="download-btn" id="download-pdf" disabled>Download High-Quality PDF</button>
         </div>
 
         <div class="preview-card">
@@ -270,6 +397,8 @@
   <script src="sqat-hero-loop.js" data-target="#hero" data-fill="true" data-captions="false"></script>
   <script>
     (function () {
+      var SUMMIT_DOWNLOAD_ENABLED = false;
+
       function wrapText(ctx, text, x, y, maxWidth, lineHeight) {
         var words = text.split(' ');
         var line = '';
@@ -403,6 +532,7 @@
       }
 
       function render() {
+        if (!SUMMIT_DOWNLOAD_ENABLED) return;
         var cfg = TEMPLATES[currentRole];
         badge.textContent = cfg.label;
         eventGroup.classList.toggle('is-hidden', !cfg.needsEvent);
@@ -429,6 +559,10 @@
       nameInput.addEventListener('input', render);
 
       downloadBtn.addEventListener('click', function () {
+        if (!SUMMIT_DOWNLOAD_ENABLED) {
+          alert('Certificate generation on this page has been turned off. Please visit https://sqat.site to download all SQAT Summit 2026 certificates, or contact sabbir@bdbots.org.');
+          return;
+        }
         if (!window.jspdf || !window.jspdf.jsPDF) {
           alert('PDF library is still loading. Please check your internet connection and try again.');
           return;
@@ -468,7 +602,11 @@
         }
       });
 
-      render();
+      if (!SUMMIT_DOWNLOAD_ENABLED) {
+        downloadBtn.disabled = true;
+      } else {
+        render();
+      }
     })();
   </script>
 </body>

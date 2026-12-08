@@ -1,0 +1,892 @@
+C:\Users\Sabbir\Downloads\SQAT_CERTIFICATE_PORTAL>git init
+Initialized empty Git repository in C:/Users/Sabbir/Downloads/SQAT_CERTIFICATE_PORTAL/.git/
+
+C:\Users\Sabbir\Downloads\SQAT_CERTIFICATE_PORTAL>git remote add origin https://github.com/TheSourav-001/SQAT-CERTIFICATE-PORTAL.git
+
+C:\Users\Sabbir\Downloads\SQAT_CERTIFICATE_PORTAL>git branch -M main
+
+C:\Users\Sabbir\Downloads\SQAT_CERTIFICATE_PORTAL>git add .
+warning: in the working copy of 'EVENT/SQAT SUMMIT 2026/JUDGE CERTIFICATE/.gitkeep', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'EVENT/SQAT SUMMIT 2026/ORGANIZER CERTIFICATE/.gitkeep', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'EVENT/SQAT SUMMIT 2026/PERTICIPENT CERTIFICATE/.gitkeep', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'EVENT/SQAT SUMMIT 2026/VOLUNTEER CERTIFICATE/.gitkeep', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'LICENSE', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'ai-augmented-software-testing.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'certificate-data.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'certificate-verification-c50711b22c7218551c1ffd247ffd43c2.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'index.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'script.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'sqat-hero-loop.js', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'sqat-summit-2026.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'style.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'verification.html', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'verification.js', LF will be replaced by CRLF the next time Git touches it
+
+C:\Users\Sabbir\Downloads\SQAT_CERTIFICATE_PORTAL>git commit -m "Update project code By iSabbir"
+[main (root-commit) df05bef] Update project code By iSabbir
+ 852 files changed, 4537 insertions(+)
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/100_Mohua Monjuri Sharon .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/101_Minhaz Uddin Shihab .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/102_Ajassum Rubaiya Arin .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/103_Mst. Mysha Anzum Prionty .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/104_Md.Ariful Hasan.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/105_Fahmida Yesmin Abedah .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/106_Israt Jahan Meem .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/107_Most Tasnim Jahan Rifa .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/108_Ashraf Sayed.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/109_Imran Un Nafi.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/10_Md. Toriqul Islam Tarek .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/110_MD. All Rafiu biswash .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/111_Mst.Talbinah Hoque Qarina .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/112_Subrina Kanij Rotna.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/113_MD. Raiyanuzzaman Khan.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/114_Md Jubaer Ahmmed Sakib .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/115_Md Jihad Islam .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/116_Nadia Kasima.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/117_Sabiha Nazir.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/118_Tanjina Akter Esha .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/119_Kazi Sumaiya .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/11_Moloy Kumar Bosu Pranto .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/120_Noushin Mehjabin.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/121_Aporajita Sanyal Pooja .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/122_Md. Tauhidul Islam .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/123_Md. Nasimul Islam Nahid.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/124_Sadia Afrin.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/125_Walid Ibne Ashraf Adib .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/126_MD Azmir Rahman Ruhit.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/127_Khaldun Hannan Mathi.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/128_Adiba Anadil.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/129_Irfan Hossain Nazat.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/12_Md Adnan Ul Islam.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/130_Jehad Ahmed .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/131_Sharmin Akter Juthi .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/132_Md. Emam Mehedi.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/133_Fatin Noor Hoque .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/134_Samiul islam.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/135_MD.Mehedi Hasan Shanto.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/136_Khaledha Akter Tarin .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/137_Md.Nahidul Islam.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/138_Syed Shariar Ahmed.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/139_Rafinul Kamal Shafin.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/13_Md Arafat Ahammad .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/140_Md.Redoan Hasan.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/141_Md. Toriqul Islam Tarek.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/142_Md. Hridoy Sikdar .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/143_Nusrat Jahan Supti .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/144_Arpon Kundu.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/145_MD Shoabur Rahman Sakib .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/146_Farhana Yesmin.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/147_Anika Bushra Imam Bela .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/148_Mahfuzur Rahman Shemul .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/149_MD. MEHEDI HASEN ZIM.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/14_Azaj Mahmud Piyal .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/150_Shamit paul.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/151_Siddika Tul Habiba Simi.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/152_MD. MAHMUDUL HASAN.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/15_Md Ridwan Ahmed.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/16_MD. Niloy Dewan.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/17_Mahmud Ibn Jafor.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/18_Tanzila Islam Tithly .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/19_Monitosh Bain.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/1_Md. Wahid Mursalin.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/20_Md.Nasim khan.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/21_Mortuza Al Muad.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/22_Arif Miah .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/23_Jakia Sultana .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/24_Md Asad Al Adil Sayed .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/25_Mushfikur Rahman .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/26_MD. Abu Rayhan .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/27_MD Rakibul Islam .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/28_ABU SABAB WACY .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/29_Md Maruf Mridha .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/2_Shawon sarkar Avi .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/30_Md. Farhan Mahmud Risat.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/31_Nusrat Jahan .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/32_Mobashshirah Kabir rhythm .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/33_Nabia Hossain  .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/34_Mong thway win.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/35_Foysal Ahmmed.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/36_Suparna Bhowmik.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/37_Khaldun Hannan Mathi.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/38_MD Mostafiqur Rahman .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/39_Md Ashikuzzamam Ashik .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/3_Md. Saeid Hassan Sohag .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/40_Md.Samiul Islam .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/41_Md. Abu Sayed .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/42_Md.Alimun Kabir.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/43_Imtiaz Mahmud .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/44_Sabbir Hossen Rafi.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/45_Parvej.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/46_Marzana Mim.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/47_Tasdid Al-Amin .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/48_Mubasharatun .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/49_Saad Al Tamim .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/4_Bickrom Shorma .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/50_Tanjina Tabassum .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/51_Shahriar Hossain Nabil.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/52_Safaeat Ahmed Sunny .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/53_Tabassum Binta Saiful.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/54_Khaphia Sultana .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/55_Abdullah Al Saif.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/56_MD. Sabbir Hasan Emon .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/57_Naim hasan.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/58_MD. SADIKUR RAHMAN MRIDUL .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/59_jawad ul islam.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/5_Md. Hridoy Sikdar .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/60_MD. Yasin.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/61_Md.Siyam Al Islam.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/62_MD. Israfil Haque .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/63_Syed Moklachour Rahman .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/64_Fahim Shahariar .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/65_Kh. Mehejarin Hasan.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/66_MD. Sazzad Hossain .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/67_Md. Minhaz Chowdhury .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/68_SHAH ISMAT MAHMUD TANIM .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/69_Md. Abu Sayed .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/6_Abdullahi Muktadi Joy.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/70_Nabil Rahman.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/71_MD.Parvez Mia.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/72_Snigdha Pramanik .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/73_Md. Sajidur Rahman Sajir.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/74_Jehad Ahmed .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/75_Prarthona Biswas puja .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/76_Mst. Farzana Akther Nupur.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/77_Mohammad Robiul Islam .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/78_MD MARUF HASAN ALL HADDY.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/79_MD Mahbub Zaman.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/7_Fatin Mahatab Nahin.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/80_Ehsanul Alam Nabil .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/81_Md Ishrakul Hoque .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/82_Most. Mosaddika Mim.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/83_Taif Al Nafin .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/84_Md. Rijone Rahman .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/85_Tasnim Ara Suchana .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/86_MD Azmir Rahman Ruhit.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/87_Deluwar Hosen.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/88_Akib Hossain Erfan.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/89_Tanjeem Rethnee .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/8_Md. Nur Alam Khan Siam.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/90_Amiya Kishor Paul Niloy .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/91_Sumaiya Akter Suma.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/92_Sanjida Parvin Deepa .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/93_Tanzid Hasan Mahi.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/94_Md Rabbi.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/95_MD. Nimul Hoque .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/96_Anika Tasnim .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/97_Nayna Sarfaraj .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/98_Md Wasin Ahmed .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/99_Talha Bin Khalid.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/1. CERTIFICATE/9_Raiba Rahman Opshori .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/100_Shahriar Rashid Khan.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/101_MD.OMAR FARUK .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/102_Prottoy Dutta Anik .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/103_Efaz AL Tasin .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/104_Md. Mahmudur Rahman Shuvo .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/105_Pallobi Saha .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/106_Shahed Ahmed.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/107_Syeda Sarin Sayeed .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/108_Md Titas Rahman .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/109_Sheikh Nishat Anam Moufik .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/10_Fardin Shariar Orpo.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/110_MD ABU MUSHA RONY.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/111_Zarin Atiya Jeba.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/112_Jousita Jahan Setu .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/113_H M Muhtasim Siam .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/114_Khaled Mahmud Nahid.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/115_Tasnim Binta Monir.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/116_Turbatul Jannah.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/117_Prachurjo Sarker Kabbyo .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/118_Mohammad Ali Nayeem .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/119_Tanvir Hasan Sifat.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/11_Md.Abdullah Al Hasib.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/120_MD.MOSTOFA.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/121_Maruf Ahmed .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/122_Mahia Hossain.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/123_Fahimul Islam Fahim.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/124_Md. Rahidul Islam .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/125_Mobassher Hossain Jame .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/126_Md.Mubashshir Alam.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/127_Mahmuda akter.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/128_Mahia Hossain.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/129_MD Nazrul Islam .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/12_Riyadus Salehin .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/130_A.N.M Mahinur islam.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/131_Shawon kazi.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/132_Akash Chandra Ray .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/133_Saiful Islam Riyad.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/134_Rakibul Hasan .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/135_Kha M Anas Shariar .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/136_Md Abdullah Al Sifar .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/137_Musfikur Rahman Emon .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/138_MD Mehedi Hasan.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/139_Fatema Zarin.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/13_Shohanur Rahman .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/140_ASM Asadullah Santo.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/141_Md Istiak Ahmed .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/142_Md. Munkasir Haque .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/143_MD Sakib Hosen.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/144_Md Tanvirul Islam.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/145_Asif alfa sany.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/146_Arafat Sany .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/147_MD Muhaiminur Rahman Maruf .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/14_Ridwan Mahmud.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/15_MD Nahid Hasan Bhuiyan .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/16_Reduanul karim Junaid .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/17_Jannatul Ferdoush Khushi .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/18_Shakibur Rahman Akash .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/19_Parvej.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/1_Shahriar Parvez.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/20_Mst.Lamia Jaman.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/21_Mahmud Hasan Arafat .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/22_Rokebul Hossain Munna .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/23_Mahin Al hasan.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/24_Md Ismam Hasan Ovi.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/25_MD. FAHAD HOSSAIN SUVO.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/26_Sumaiya Akter Sumi .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/27_Kashif Rahmotullah.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/28_MD. GALIB MAHMUD AOFI.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/29_Sanjida Sultana Khushi .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/2_Shahedul Islam Joy .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/30_MD. AZIZUL ISLAM .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/31_Mohammad Walid Rahman.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/32_Shahariar Sadik .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/33_Sadia Afrin .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/34_Md. Raj Aryan.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/35_K.M. Fathum Mubin Sachcha .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/36_Mahmud Rana Tonmoy.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/37_Zannatul Farzana Maria .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/38_Kashif Rahmotullah.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/39_Shamim Madbor .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/3_Md Naeem  Miah .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/40_Jayed Ebna Alom Poluk.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/41_Tahmid Hussan.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/42_Md Jubaer Ahmmed Sakib.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/43_SM Ashraful Hoque .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/44_Ikram Akbar Arian .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/45_MD. SAKIB HASSAN .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/46_Md.Galib Mahmud Aofi.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/47_Tanzil Ahmed Alok .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/48_Mohammad Mutasim Fuad.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/49_Md Ratul Bhuiyan.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/4_Anirudro Saha .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/50_Mithila Tabassum .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/51_Ishrat Jahan .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/52_Robayet Ratul.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/53_Nure Jannat .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/54_Mst.Anika Islam Tonne.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/55_Sara Rubaya.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/56_Md. Nayem Rahman Nasim .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/57_TARIKUL ISLAM.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/58_Sabbir Hossain.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/59_MOST Farhana Jannat Saki .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/5_MD. AL-AMIN.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/60_Bodiul Alam Badhon .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/61_MD MARUF HASAN .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/62_Tanvir Ahmed.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/63_Shabekun Nahar Urbi .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/64_Prottoy Dutta Anik .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/65_Sabina Easmin Meem.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/66_Sajid Abdullah .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/67_Md. Sabbir Ahmad.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/68_Sumaiyea Binte Faruque .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/69_Afsana Akter Anny.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/6_Pabitro chandra shil .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/70_Md Bayazid Bostami .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/71_Saheen Alam Shuvo.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/72_Redwan Hossain Saiem.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/73_MD Zahid Hasan .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/74_Rahat Sahriar Rafi .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/75_Md Hasibul Islam.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/76_Tanvir Ahmed Tonmoy .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/77_Ariyan Reza .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/78_Alok Saha.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/79_Angkita Basak.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/7_Sheikh Md Abu Shaid Rasel.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/80_Khandaker Samin Yeasar.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/81_Zihad Hasan .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/82_Mahamudul Hasan Naiem.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/83_Shah Md. Saifullah Ibnul Tanvir .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/84_SAIMUM HASAN.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/85_Adhara Paul.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/86_Snigdha Pramanik .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/87_Mehedi hasan .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/88_Anindita Ghosh Mridu .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/89_Rajin Al-Maruf .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/8_Nafiur Rahman Shafi.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/90_MD. SHOAIB.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/91_Md Sajjad Hossain Nahid .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/92_MD Al Shahoriar Hossain Tanim .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/93_Md. Rabbi Hasan .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/94_Mitali Banik .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/95_Nahid Hasan.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/96_Tanvir Hasan Siam .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/97_Amio Das.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/98_Soliman Hossen Sady.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/99_Simul Seam Rifat .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/2. CERTIFICATE/9_Abdullah Mahmood.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/100_SUJON AHMED .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/101_Amdadul Hak Nadim .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/102_Nurjahan Mim .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/103_A Al Jubair .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/104_Kazi Ashikul Islam .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/105_Umme Sayma .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/106_EFFAT TANHA.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/107_Tanvir Hossen Shihab .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/108_Afia Azizah Anika .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/109_Sodik Islam Ebon.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/10_Sornal Saha.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/110_MD Arik Abrar.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/11_Israt Jahan Meem .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/12_EAKUB HOSSEN FAHIM .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/13_Md Rabby Islam.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/14_Reaz Bin Ahmed .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/15_Md. Fardin .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/16_Abdullah Al Batin .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/17_Mim Hossain .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/18_MD. ALL Rafiu biswash .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/19_Amir Khan Ananto .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/1_Md Raisul Islam Khan .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/20_Mahadi Hasan.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/21_Azra Islam Tanisha.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/22_Md Tasikur Rahman Tamim.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/23_Faujia Haque.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/24_Sadia Islam Urmi .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/25_Md. Abdul Mukit.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/26_MD. Shoeb Hossain.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/27_MD Akram Uddin Niloy .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/28_Asif Karim Alif .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/29_MD.MOJAMMEL NAHID.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/2_MD.SHAH JALAL MAHIM.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/30_Anik Paul.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/31_MD Akram Uddin Niloy .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/32_MD JAKARIA HOSSAIN .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/33_MD.Fahim Ahmed.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/34_Al Tasnia Tabassum Prapti .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/35_Sourav Dipta Apu.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/36_Sadia Islam Urmi .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/37_Md. Redwan Rahat Abir.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/38_Upama paul achal.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/39_Bipro Sarker .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/3_SABBIR AHMED.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/40_Samiul Hossain Mahim .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/41_Ashraful hassan .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/42_Md. Shoab Islam .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/43_Suraiya Binta Salim .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/44_MS. Nusrat Jahan Rima .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/45_S.M Shihab.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/46_Afia Azizah Anika.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/47_Maksudul Islam.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/48_Shawon sarkar Avi.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/49_Ashraful hassan .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/4_Md.Abujar Hossen .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/50_Mohammad Saifullah Monsoor.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/51_MD. Asif Shikdar Nahid .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/52_MD.Samiul Huq.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/53_Pial Poddar.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/54_Tanzila Islam Chowdhury.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/55_Kabbo Saha.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/56_Nur E Ava Tasnim .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/57_Sabiha Hossain Farin .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/58_Sing May.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/59_Tansina afnan.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/5_Shibashis Das .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/60_MD MUNTASIR MAMUN LIHAN .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/61_MD. Anis Ahmed Arko .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/62_MD Walyullah Maruf .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/63_ABU JAKARIA HASU .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/64_Rahatul Ashekin .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/65_MD.Owahid Bin Islam.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/66_Nowshin Tasmim Mithila .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/67_Al shahria .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/68_Abdullah - Al - Arafat Sirat.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/69_Mahfuzur Rahman Evan.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/6_Asif Mhamud.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/70_Md. Moniruzzaman .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/71_Md.Rifat Hossain .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/72_MD.Mostahid  Islam Riad.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/73_Arittra Sarker.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/74_Sakib Ahmed .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/75_Jousita Jahan Setu .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/76_Minhaz Uddin Shihab .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/77_Samia Islam Trisha.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/78_Md.Abu Yusuf.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/79_Md. Tasnimul Hasan Ratul.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/7_Sabbir Ahmed.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/80_Sabbir Al Mahmud Siyam.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/81_Oynndrila Singh Purkayestha.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/82_Nishat Tasnim .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/83_Muntasir Hasan Jim.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/84_Eyas.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/85_Saima  Akter.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/86_Md Rafiqul Islam .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/87_Ashikur Rahman Sazim .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/88_MD Sabbir Hossien .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/89_Yeasin Arafat .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/8_Meherun Necha Borsha .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/90_Md. Rafin Shikder.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/91_Md. Mehedi Hasan Rohan .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/92_Ahsan Habib Khan .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/93_Aranna Saha.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/94_Mahmudul Hasan .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/95_Mohammad Saifullah Monsoor.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/96_Asmaul Husna Nipun .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/97_MD SADMAN SHAID .pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/98_Nabiul Hasan Munna.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/99_Yeamin.pdf
+ create mode 100644 EVENT/AI Augmented Software Testing/3. CERTIFICATE/9_Md Imran Hossain .pdf
+ create mode 100644 EVENT/SQAT SUMMIT 2026/JUDGE CERTIFICATE/.gitkeep
+ create mode 100644 EVENT/SQAT SUMMIT 2026/JUDGE CERTIFICATE/JUDGE.jpg
+ create mode 100644 EVENT/SQAT SUMMIT 2026/ORGANIZER CERTIFICATE/.gitkeep
+ create mode 100644 EVENT/SQAT SUMMIT 2026/ORGANIZER CERTIFICATE/ORGANIZER.jpg
+ create mode 100644 EVENT/SQAT SUMMIT 2026/PERTICIPENT CERTIFICATE/.gitkeep
+ create mode 100644 EVENT/SQAT SUMMIT 2026/PERTICIPENT CERTIFICATE/PERTICIPENT.jpg
+ create mode 100644 EVENT/SQAT SUMMIT 2026/VOLUNTEER CERTIFICATE/.gitkeep
+ create mode 100644 EVENT/SQAT SUMMIT 2026/VOLUNTEER CERTIFICATE/VOLUNTEER.jpg
+ create mode 100644 LICENSE
+ create mode 100644 ORGANIZATION LOGO/SQAT LOGO.png
+ create mode 100644 QR CODE/central-certificate-verification.png
+ create mode 100644 README.md
+ create mode 100644 ai-augmented-software-testing.html
+ create mode 100644 all winner/10.jpg
+ create mode 100644 all winner/11.jpg
+ create mode 100644 all winner/12.jpg
+ create mode 100644 all winner/13.jpg
+ create mode 100644 all winner/14.jpg
+ create mode 100644 all winner/15.jpg
+ create mode 100644 all winner/16.jpg
+ create mode 100644 all winner/7.jpg
+ create mode 100644 all winner/8.jpg
+ create mode 100644 all winner/9.jpg
+ create mode 100644 assets/sqat-logo-transparent.png
+ create mode 100644 assets/sqat-logo.png
+ create mode 100644 certificate-data.js
+ create mode 100644 certificate-verification-c50711b22c7218551c1ffd247ffd43c2.html
+ create mode 100644 certificates/100_Mohua Monjuri Sharon .pdf
+ create mode 100644 certificates/100_SUJON AHMED .pdf
+ create mode 100644 certificates/100_Shahriar Rashid Khan.pdf
+ create mode 100644 certificates/101_Amdadul Hak Nadim .pdf
+ create mode 100644 certificates/101_MD.OMAR FARUK .pdf
+ create mode 100644 certificates/101_Minhaz Uddin Shihab .pdf
+ create mode 100644 certificates/102_Ajassum Rubaiya Arin .pdf
+ create mode 100644 certificates/102_Nurjahan Mim .pdf
+ create mode 100644 certificates/102_Prottoy Dutta Anik .pdf
+ create mode 100644 certificates/103_A Al Jubair .pdf
+ create mode 100644 certificates/103_Efaz AL Tasin .pdf
+ create mode 100644 certificates/103_Mst. Mysha Anzum Prionty .pdf
+ create mode 100644 certificates/104_Kazi Ashikul Islam .pdf
+ create mode 100644 certificates/104_Md. Mahmudur Rahman Shuvo .pdf
+ create mode 100644 certificates/104_Md.Ariful Hasan.pdf
+ create mode 100644 certificates/105_Fahmida Yesmin Abedah .pdf
+ create mode 100644 certificates/105_Pallobi Saha .pdf
+ create mode 100644 certificates/105_Umme Sayma .pdf
+ create mode 100644 certificates/106_EFFAT TANHA.pdf
+ create mode 100644 certificates/106_Israt Jahan Meem .pdf
+ create mode 100644 certificates/106_Shahed Ahmed.pdf
+ create mode 100644 certificates/107_Most Tasnim Jahan Rifa .pdf
+ create mode 100644 certificates/107_Syeda Sarin Sayeed .pdf
+ create mode 100644 certificates/107_Tanvir Hossen Shihab .pdf
+ create mode 100644 certificates/108_Afia Azizah Anika .pdf
+ create mode 100644 certificates/108_Ashraf Sayed.pdf
+ create mode 100644 certificates/108_Md Titas Rahman .pdf
+ create mode 100644 certificates/109_Imran Un Nafi.pdf
+ create mode 100644 certificates/109_Sheikh Nishat Anam Moufik .pdf
+ create mode 100644 certificates/109_Sodik Islam Ebon.pdf
+ create mode 100644 certificates/10_Fardin Shariar Orpo.pdf
+ create mode 100644 certificates/10_Md. Toriqul Islam Tarek .pdf
+ create mode 100644 certificates/10_Sornal Saha.pdf
+ create mode 100644 certificates/110_MD ABU MUSHA RONY.pdf
+ create mode 100644 certificates/110_MD Arik Abrar.pdf
+ create mode 100644 certificates/110_MD. All Rafiu biswash .pdf
+ create mode 100644 certificates/111_Mst.Talbinah Hoque Qarina .pdf
+ create mode 100644 certificates/111_Zarin Atiya Jeba.pdf
+ create mode 100644 certificates/112_Jousita Jahan Setu .pdf
+ create mode 100644 certificates/112_Subrina Kanij Rotna.pdf
+ create mode 100644 certificates/113_H M Muhtasim Siam .pdf
+ create mode 100644 certificates/113_MD. Raiyanuzzaman Khan.pdf
+ create mode 100644 certificates/114_Khaled Mahmud Nahid.pdf
+ create mode 100644 certificates/114_Md Jubaer Ahmmed Sakib .pdf
+ create mode 100644 certificates/115_Md Jihad Islam .pdf
+ create mode 100644 certificates/115_Tasnim Binta Monir.pdf
+ create mode 100644 certificates/116_Nadia Kasima.pdf
+ create mode 100644 certificates/116_Turbatul Jannah.pdf
+ create mode 100644 certificates/117_Prachurjo Sarker Kabbyo .pdf
+ create mode 100644 certificates/117_Sabiha Nazir.pdf
+ create mode 100644 certificates/118_Mohammad Ali Nayeem .pdf
+ create mode 100644 certificates/118_Tanjina Akter Esha .pdf
+ create mode 100644 certificates/119_Kazi Sumaiya .pdf
+ create mode 100644 certificates/119_Tanvir Hasan Sifat.pdf
+ create mode 100644 certificates/11_Israt Jahan Meem .pdf
+ create mode 100644 certificates/11_Md.Abdullah Al Hasib.pdf
+ create mode 100644 certificates/11_Moloy Kumar Bosu Pranto .pdf
+ create mode 100644 certificates/120_MD.MOSTOFA.pdf
+ create mode 100644 certificates/120_Noushin Mehjabin.pdf
+ create mode 100644 certificates/121_Aporajita Sanyal Pooja .pdf
+ create mode 100644 certificates/121_Maruf Ahmed .pdf
+ create mode 100644 certificates/122_Mahia Hossain.pdf
+ create mode 100644 certificates/122_Md. Tauhidul Islam .pdf
+ create mode 100644 certificates/123_Fahimul Islam Fahim.pdf
+ create mode 100644 certificates/123_Md. Nasimul Islam Nahid.pdf
+ create mode 100644 certificates/124_Md. Rahidul Islam .pdf
+ create mode 100644 certificates/124_Sadia Afrin.pdf
+ create mode 100644 certificates/125_Mobassher Hossain Jame .pdf
+ create mode 100644 certificates/125_Walid Ibne Ashraf Adib .pdf
+ create mode 100644 certificates/126_MD Azmir Rahman Ruhit.pdf
+ create mode 100644 certificates/126_Md.Mubashshir Alam.pdf
+ create mode 100644 certificates/127_Khaldun Hannan Mathi.pdf
+ create mode 100644 certificates/127_Mahmuda akter.pdf
+ create mode 100644 certificates/128_Adiba Anadil.pdf
+ create mode 100644 certificates/128_Mahia Hossain.pdf
+ create mode 100644 certificates/129_Irfan Hossain Nazat.pdf
+ create mode 100644 certificates/129_MD Nazrul Islam .pdf
+ create mode 100644 certificates/12_EAKUB HOSSEN FAHIM .pdf
+ create mode 100644 certificates/12_Md Adnan Ul Islam.pdf
+ create mode 100644 certificates/12_Riyadus Salehin .pdf
+ create mode 100644 certificates/130_A.N.M Mahinur islam.pdf
+ create mode 100644 certificates/130_Jehad Ahmed .pdf
+ create mode 100644 certificates/131_Sharmin Akter Juthi .pdf
+ create mode 100644 certificates/131_Shawon kazi.pdf
+ create mode 100644 certificates/132_Akash Chandra Ray .pdf
+ create mode 100644 certificates/132_Md. Emam Mehedi.pdf
+ create mode 100644 certificates/133_Fatin Noor Hoque .pdf
+ create mode 100644 certificates/133_Saiful Islam Riyad.pdf
+ create mode 100644 certificates/134_Rakibul Hasan .pdf
+ create mode 100644 certificates/134_Samiul islam.pdf
+ create mode 100644 certificates/135_Kha M Anas Shariar .pdf
+ create mode 100644 certificates/135_MD.Mehedi Hasan Shanto.pdf
+ create mode 100644 certificates/136_Khaledha Akter Tarin .pdf
+ create mode 100644 certificates/136_Md Abdullah Al Sifar .pdf
+ create mode 100644 certificates/137_Md.Nahidul Islam.pdf
+ create mode 100644 certificates/137_Musfikur Rahman Emon .pdf
+ create mode 100644 certificates/138_MD Mehedi Hasan.pdf
+ create mode 100644 certificates/138_Syed Shariar Ahmed.pdf
+ create mode 100644 certificates/139_Fatema Zarin.pdf
+ create mode 100644 certificates/139_Rafinul Kamal Shafin.pdf
+ create mode 100644 certificates/13_Md Arafat Ahammad .pdf
+ create mode 100644 certificates/13_Md Rabby Islam.pdf
+ create mode 100644 certificates/13_Shohanur Rahman .pdf
+ create mode 100644 certificates/140_ASM Asadullah Santo.pdf
+ create mode 100644 certificates/140_Md.Redoan Hasan.pdf
+ create mode 100644 certificates/141_Md Istiak Ahmed .pdf
+ create mode 100644 certificates/141_Md. Toriqul Islam Tarek.pdf
+ create mode 100644 certificates/142_Md. Hridoy Sikdar .pdf
+ create mode 100644 certificates/142_Md. Munkasir Haque .pdf
+ create mode 100644 certificates/143_MD Sakib Hosen.pdf
+ create mode 100644 certificates/143_Nusrat Jahan Supti .pdf
+ create mode 100644 certificates/144_Arpon Kundu.pdf
+ create mode 100644 certificates/144_Md Tanvirul Islam.pdf
+ create mode 100644 certificates/145_Asif alfa sany.pdf
+ create mode 100644 certificates/145_MD Shoabur Rahman Sakib .pdf
+ create mode 100644 certificates/146_Arafat Sany .pdf
+ create mode 100644 certificates/146_Farhana Yesmin.pdf
+ create mode 100644 certificates/147_Anika Bushra Imam Bela .pdf
+ create mode 100644 certificates/147_MD Muhaiminur Rahman Maruf .pdf
+ create mode 100644 certificates/148_Mahfuzur Rahman Shemul .pdf
+ create mode 100644 certificates/149_MD. MEHEDI HASEN ZIM.pdf
+ create mode 100644 certificates/14_Azaj Mahmud Piyal .pdf
+ create mode 100644 certificates/14_Reaz Bin Ahmed .pdf
+ create mode 100644 certificates/14_Ridwan Mahmud.pdf
+ create mode 100644 certificates/150_Shamit paul.pdf
+ create mode 100644 certificates/151_Siddika Tul Habiba Simi.pdf
+ create mode 100644 certificates/152_MD. MAHMUDUL HASAN.pdf
+ create mode 100644 certificates/15_MD Nahid Hasan Bhuiyan .pdf
+ create mode 100644 certificates/15_Md Ridwan Ahmed.pdf
+ create mode 100644 certificates/15_Md. Fardin .pdf
+ create mode 100644 certificates/16_Abdullah Al Batin .pdf
+ create mode 100644 certificates/16_MD. Niloy Dewan.pdf
+ create mode 100644 certificates/16_Reduanul karim Junaid .pdf
+ create mode 100644 certificates/17_Jannatul Ferdoush Khushi .pdf
+ create mode 100644 certificates/17_Mahmud Ibn Jafor.pdf
+ create mode 100644 certificates/17_Mim Hossain .pdf
+ create mode 100644 certificates/18_MD. ALL Rafiu biswash .pdf
+ create mode 100644 certificates/18_Shakibur Rahman Akash .pdf
+ create mode 100644 certificates/18_Tanzila Islam Tithly .pdf
+ create mode 100644 certificates/19_Amir Khan Ananto .pdf
+ create mode 100644 certificates/19_Monitosh Bain.pdf
+ create mode 100644 certificates/19_Parvej.pdf
+ create mode 100644 certificates/1_Md Raisul Islam Khan .pdf
+ create mode 100644 certificates/1_Md. Wahid Mursalin.pdf
+ create mode 100644 certificates/1_Shahriar Parvez.pdf
+ create mode 100644 certificates/20_Mahadi Hasan.pdf
+ create mode 100644 certificates/20_Md.Nasim khan.pdf
+ create mode 100644 certificates/20_Mst.Lamia Jaman.pdf
+ create mode 100644 certificates/21_Azra Islam Tanisha.pdf
+ create mode 100644 certificates/21_Mahmud Hasan Arafat .pdf
+ create mode 100644 certificates/21_Mortuza Al Muad.pdf
+ create mode 100644 certificates/22_Arif Miah .pdf
+ create mode 100644 certificates/22_Md Tasikur Rahman Tamim.pdf
+ create mode 100644 certificates/22_Rokebul Hossain Munna .pdf
+ create mode 100644 certificates/23_Faujia Haque.pdf
+ create mode 100644 certificates/23_Jakia Sultana .pdf
+ create mode 100644 certificates/23_Mahin Al hasan.pdf
+ create mode 100644 certificates/24_Md Asad Al Adil Sayed .pdf
+ create mode 100644 certificates/24_Md Ismam Hasan Ovi.pdf
+ create mode 100644 certificates/24_Sadia Islam Urmi .pdf
+ create mode 100644 certificates/25_MD. FAHAD HOSSAIN SUVO.pdf
+ create mode 100644 certificates/25_Md. Abdul Mukit.pdf
+ create mode 100644 certificates/25_Mushfikur Rahman .pdf
+ create mode 100644 certificates/26_MD. Abu Rayhan .pdf
+ create mode 100644 certificates/26_MD. Shoeb Hossain.pdf
+ create mode 100644 certificates/26_Sumaiya Akter Sumi .pdf
+ create mode 100644 certificates/27_Kashif Rahmotullah.pdf
+ create mode 100644 certificates/27_MD Akram Uddin Niloy .pdf
+ create mode 100644 certificates/27_MD Rakibul Islam .pdf
+ create mode 100644 certificates/28_ABU SABAB WACY .pdf
+ create mode 100644 certificates/28_Asif Karim Alif .pdf
+ create mode 100644 certificates/28_MD. GALIB MAHMUD AOFI.pdf
+ create mode 100644 certificates/29_MD.MOJAMMEL NAHID.pdf
+ create mode 100644 certificates/29_Md Maruf Mridha .pdf
+ create mode 100644 certificates/29_Sanjida Sultana Khushi .pdf
+ create mode 100644 certificates/2_MD.SHAH JALAL MAHIM.pdf
+ create mode 100644 certificates/2_Shahedul Islam Joy .pdf
+ create mode 100644 certificates/2_Shawon sarkar Avi .pdf
+ create mode 100644 certificates/30_Anik Paul.pdf
+ create mode 100644 certificates/30_MD. AZIZUL ISLAM .pdf
+ create mode 100644 certificates/30_Md. Farhan Mahmud Risat.pdf
+ create mode 100644 certificates/31_MD Akram Uddin Niloy .pdf
+ create mode 100644 certificates/31_Mohammad Walid Rahman.pdf
+ create mode 100644 certificates/31_Nusrat Jahan .pdf
+ create mode 100644 certificates/32_MD JAKARIA HOSSAIN .pdf
+ create mode 100644 certificates/32_Mobashshirah Kabir rhythm .pdf
+ create mode 100644 certificates/32_Shahariar Sadik .pdf
+ create mode 100644 certificates/33_MD.Fahim Ahmed.pdf
+ create mode 100644 certificates/33_Nabia Hossain  .pdf
+ create mode 100644 certificates/33_Sadia Afrin .pdf
+ create mode 100644 certificates/34_Al Tasnia Tabassum Prapti .pdf
+ create mode 100644 certificates/34_Md. Raj Aryan.pdf
+ create mode 100644 certificates/34_Mong thway win.pdf
+ create mode 100644 certificates/35_Foysal Ahmmed.pdf
+ create mode 100644 certificates/35_K.M. Fathum Mubin Sachcha .pdf
+ create mode 100644 certificates/35_Sourav Dipta Apu.pdf
+ create mode 100644 certificates/36_Mahmud Rana Tonmoy.pdf
+ create mode 100644 certificates/36_Sadia Islam Urmi .pdf
+ create mode 100644 certificates/36_Suparna Bhowmik.pdf
+ create mode 100644 certificates/37_Khaldun Hannan Mathi.pdf
+ create mode 100644 certificates/37_Md. Redwan Rahat Abir.pdf
+ create mode 100644 certificates/37_Zannatul Farzana Maria .pdf
+ create mode 100644 certificates/38_Kashif Rahmotullah.pdf
+ create mode 100644 certificates/38_MD Mostafiqur Rahman .pdf
+ create mode 100644 certificates/38_Upama paul achal.pdf
+ create mode 100644 certificates/39_Bipro Sarker .pdf
+ create mode 100644 certificates/39_Md Ashikuzzamam Ashik .pdf
+ create mode 100644 certificates/39_Shamim Madbor .pdf
+ create mode 100644 certificates/3_Md Naeem  Miah .pdf
+ create mode 100644 certificates/3_Md. Saeid Hassan Sohag .pdf
+ create mode 100644 certificates/3_SABBIR AHMED.pdf
+ create mode 100644 certificates/40_Jayed Ebna Alom Poluk.pdf
+ create mode 100644 certificates/40_Md.Samiul Islam .pdf
+ create mode 100644 certificates/40_Samiul Hossain Mahim .pdf
+ create mode 100644 certificates/41_Ashraful hassan .pdf
+ create mode 100644 certificates/41_Md. Abu Sayed .pdf
+ create mode 100644 certificates/41_Tahmid Hussan.pdf
+ create mode 100644 certificates/42_Md Jubaer Ahmmed Sakib.pdf
+ create mode 100644 certificates/42_Md. Shoab Islam .pdf
+ create mode 100644 certificates/42_Md.Alimun Kabir.pdf
+ create mode 100644 certificates/43_Imtiaz Mahmud .pdf
+ create mode 100644 certificates/43_SM Ashraful Hoque .pdf
+ create mode 100644 certificates/43_Suraiya Binta Salim .pdf
+ create mode 100644 certificates/44_Ikram Akbar Arian .pdf
+ create mode 100644 certificates/44_MS. Nusrat Jahan Rima .pdf
+ create mode 100644 certificates/44_Sabbir Hossen Rafi.pdf
+ create mode 100644 certificates/45_MD. SAKIB HASSAN .pdf
+ create mode 100644 certificates/45_Parvej.pdf
+ create mode 100644 certificates/45_S.M Shihab.pdf
+ create mode 100644 certificates/46_Afia Azizah Anika.pdf
+ create mode 100644 certificates/46_Marzana Mim.pdf
+ create mode 100644 certificates/46_Md.Galib Mahmud Aofi.pdf
+ create mode 100644 certificates/47_Maksudul Islam.pdf
+ create mode 100644 certificates/47_Tanzil Ahmed Alok .pdf
+ create mode 100644 certificates/47_Tasdid Al-Amin .pdf
+ create mode 100644 certificates/48_Mohammad Mutasim Fuad.pdf
+ create mode 100644 certificates/48_Mubasharatun .pdf
+ create mode 100644 certificates/48_Shawon sarkar Avi.pdf
+ create mode 100644 certificates/49_Ashraful hassan .pdf
+ create mode 100644 certificates/49_Md Ratul Bhuiyan.pdf
+ create mode 100644 certificates/49_Saad Al Tamim .pdf
+ create mode 100644 certificates/4_Anirudro Saha .pdf
+ create mode 100644 certificates/4_Bickrom Shorma .pdf
+ create mode 100644 certificates/4_Md.Abujar Hossen .pdf
+ create mode 100644 certificates/50_Mithila Tabassum .pdf
+ create mode 100644 certificates/50_Mohammad Saifullah Monsoor.pdf
+ create mode 100644 certificates/50_Tanjina Tabassum .pdf
+ create mode 100644 certificates/51_Ishrat Jahan .pdf
+ create mode 100644 certificates/51_MD. Asif Shikdar Nahid .pdf
+ create mode 100644 certificates/51_Shahriar Hossain Nabil.pdf
+ create mode 100644 certificates/52_MD.Samiul Huq.pdf
+ create mode 100644 certificates/52_Robayet Ratul.pdf
+ create mode 100644 certificates/52_Safaeat Ahmed Sunny .pdf
+ create mode 100644 certificates/53_Nure Jannat .pdf
+ create mode 100644 certificates/53_Pial Poddar.pdf
+ create mode 100644 certificates/53_Tabassum Binta Saiful.pdf
+ create mode 100644 certificates/54_Khaphia Sultana .pdf
+ create mode 100644 certificates/54_Mst.Anika Islam Tonne.pdf
+ create mode 100644 certificates/54_Tanzila Islam Chowdhury.pdf
+ create mode 100644 certificates/55_Abdullah Al Saif.pdf
+ create mode 100644 certificates/55_Kabbo Saha.pdf
+ create mode 100644 certificates/55_Sara Rubaya.pdf
+ create mode 100644 certificates/56_MD. Sabbir Hasan Emon .pdf
+ create mode 100644 certificates/56_Md. Nayem Rahman Nasim .pdf
+ create mode 100644 certificates/56_Nur E Ava Tasnim .pdf
+ create mode 100644 certificates/57_Naim hasan.pdf
+ create mode 100644 certificates/57_Sabiha Hossain Farin .pdf
+ create mode 100644 certificates/57_TARIKUL ISLAM.pdf
+ create mode 100644 certificates/58_MD. SADIKUR RAHMAN MRIDUL .pdf
+ create mode 100644 certificates/58_Sabbir Hossain.pdf
+ create mode 100644 certificates/58_Sing May.pdf
+ create mode 100644 certificates/59_MOST Farhana Jannat Saki .pdf
+ create mode 100644 certificates/59_Tansina afnan.pdf
+ create mode 100644 certificates/59_jawad ul islam.pdf
+ create mode 100644 certificates/5_MD. AL-AMIN.pdf
+ create mode 100644 certificates/5_Md. Hridoy Sikdar .pdf
+ create mode 100644 certificates/5_Shibashis Das .pdf
+ create mode 100644 certificates/60_Bodiul Alam Badhon .pdf
+ create mode 100644 certificates/60_MD MUNTASIR MAMUN LIHAN .pdf
+ create mode 100644 certificates/60_MD. Yasin.pdf
+ create mode 100644 certificates/61_MD MARUF HASAN .pdf
+ create mode 100644 certificates/61_MD. Anis Ahmed Arko .pdf
+ create mode 100644 certificates/61_Md.Siyam Al Islam.pdf
+ create mode 100644 certificates/62_MD Walyullah Maruf .pdf
+ create mode 100644 certificates/62_MD. Israfil Haque .pdf
+ create mode 100644 certificates/62_Tanvir Ahmed.pdf
+ create mode 100644 certificates/63_ABU JAKARIA HASU .pdf
+ create mode 100644 certificates/63_Shabekun Nahar Urbi .pdf
+ create mode 100644 certificates/63_Syed Moklachour Rahman .pdf
+ create mode 100644 certificates/64_Fahim Shahariar .pdf
+ create mode 100644 certificates/64_Prottoy Dutta Anik .pdf
+ create mode 100644 certificates/64_Rahatul Ashekin .pdf
+ create mode 100644 certificates/65_Kh. Mehejarin Hasan.pdf
+ create mode 100644 certificates/65_MD.Owahid Bin Islam.pdf
+ create mode 100644 certificates/65_Sabina Easmin Meem.pdf
+ create mode 100644 certificates/66_MD. Sazzad Hossain .pdf
+ create mode 100644 certificates/66_Nowshin Tasmim Mithila .pdf
+ create mode 100644 certificates/66_Sajid Abdullah .pdf
+ create mode 100644 certificates/67_Al shahria .pdf
+ create mode 100644 certificates/67_Md. Minhaz Chowdhury .pdf
+ create mode 100644 certificates/67_Md. Sabbir Ahmad.pdf
+ create mode 100644 certificates/68_Abdullah - Al - Arafat Sirat.pdf
+ create mode 100644 certificates/68_SHAH ISMAT MAHMUD TANIM .pdf
+ create mode 100644 certificates/68_Sumaiyea Binte Faruque .pdf
+ create mode 100644 certificates/69_Afsana Akter Anny.pdf
+ create mode 100644 certificates/69_Mahfuzur Rahman Evan.pdf
+ create mode 100644 certificates/69_Md. Abu Sayed .pdf
+ create mode 100644 certificates/6_Abdullahi Muktadi Joy.pdf
+ create mode 100644 certificates/6_Asif Mhamud.pdf
+ create mode 100644 certificates/6_Pabitro chandra shil .pdf
+ create mode 100644 certificates/70_Md Bayazid Bostami .pdf
+ create mode 100644 certificates/70_Md. Moniruzzaman .pdf
+ create mode 100644 certificates/70_Nabil Rahman.pdf
+ create mode 100644 certificates/71_MD.Parvez Mia.pdf
+ create mode 100644 certificates/71_Md.Rifat Hossain .pdf
+ create mode 100644 certificates/71_Saheen Alam Shuvo.pdf
+ create mode 100644 certificates/72_MD.Mostahid  Islam Riad.pdf
+ create mode 100644 certificates/72_Redwan Hossain Saiem.pdf
+ create mode 100644 certificates/72_Snigdha Pramanik .pdf
+ create mode 100644 certificates/73_Arittra Sarker.pdf
+ create mode 100644 certificates/73_MD Zahid Hasan .pdf
+ create mode 100644 certificates/73_Md. Sajidur Rahman Sajir.pdf
+ create mode 100644 certificates/74_Jehad Ahmed .pdf
+ create mode 100644 certificates/74_Rahat Sahriar Rafi .pdf
+ create mode 100644 certificates/74_Sakib Ahmed .pdf
+ create mode 100644 certificates/75_Jousita Jahan Setu .pdf
+ create mode 100644 certificates/75_Md Hasibul Islam.pdf
+ create mode 100644 certificates/75_Prarthona Biswas puja .pdf
+ create mode 100644 certificates/76_Minhaz Uddin Shihab .pdf
+ create mode 100644 certificates/76_Mst. Farzana Akther Nupur.pdf
+ create mode 100644 certificates/76_Tanvir Ahmed Tonmoy .pdf
+ create mode 100644 certificates/77_Ariyan Reza .pdf
+ create mode 100644 certificates/77_Mohammad Robiul Islam .pdf
+ create mode 100644 certificates/77_Samia Islam Trisha.pdf
+ create mode 100644 certificates/78_Alok Saha.pdf
+ create mode 100644 certificates/78_MD MARUF HASAN ALL HADDY.pdf
+ create mode 100644 certificates/78_Md.Abu Yusuf.pdf
+ create mode 100644 certificates/79_Angkita Basak.pdf
+ create mode 100644 certificates/79_MD Mahbub Zaman.pdf
+ create mode 100644 certificates/79_Md. Tasnimul Hasan Ratul.pdf
+ create mode 100644 certificates/7_Fatin Mahatab Nahin.pdf
+ create mode 100644 certificates/7_Sabbir Ahmed.pdf
+ create mode 100644 certificates/7_Sheikh Md Abu Shaid Rasel.pdf
+ create mode 100644 certificates/80_Ehsanul Alam Nabil .pdf
+ create mode 100644 certificates/80_Khandaker Samin Yeasar.pdf
+ create mode 100644 certificates/80_Sabbir Al Mahmud Siyam.pdf
+ create mode 100644 certificates/81_Md Ishrakul Hoque .pdf
+ create mode 100644 certificates/81_Oynndrila Singh Purkayestha.pdf
+ create mode 100644 certificates/81_Zihad Hasan .pdf
+ create mode 100644 certificates/82_Mahamudul Hasan Naiem.pdf
+ create mode 100644 certificates/82_Most. Mosaddika Mim.pdf
+ create mode 100644 certificates/82_Nishat Tasnim .pdf
+ create mode 100644 certificates/83_Muntasir Hasan Jim.pdf
+ create mode 100644 certificates/83_Shah Md. Saifullah Ibnul Tanvir .pdf
+ create mode 100644 certificates/83_Taif Al Nafin .pdf
+ create mode 100644 certificates/84_Eyas.pdf
+ create mode 100644 certificates/84_Md. Rijone Rahman .pdf
+ create mode 100644 certificates/84_SAIMUM HASAN.pdf
+ create mode 100644 certificates/85_Adhara Paul.pdf
+ create mode 100644 certificates/85_Saima  Akter.pdf
+ create mode 100644 certificates/85_Tasnim Ara Suchana .pdf
+ create mode 100644 certificates/86_MD Azmir Rahman Ruhit.pdf
+ create mode 100644 certificates/86_Md Rafiqul Islam .pdf
+ create mode 100644 certificates/86_Snigdha Pramanik .pdf
+ create mode 100644 certificates/87_Ashikur Rahman Sazim .pdf
+ create mode 100644 certificates/87_Deluwar Hosen.pdf
+ create mode 100644 certificates/87_Mehedi hasan .pdf
+ create mode 100644 certificates/88_Akib Hossain Erfan.pdf
+ create mode 100644 certificates/88_Anindita Ghosh Mridu .pdf
+ create mode 100644 certificates/88_MD Sabbir Hossien .pdf
+ create mode 100644 certificates/89_Rajin Al-Maruf .pdf
+ create mode 100644 certificates/89_Tanjeem Rethnee .pdf
+ create mode 100644 certificates/89_Yeasin Arafat .pdf
+ create mode 100644 certificates/8_Md. Nur Alam Khan Siam.pdf
+ create mode 100644 certificates/8_Meherun Necha Borsha .pdf
+ create mode 100644 certificates/8_Nafiur Rahman Shafi.pdf
+ create mode 100644 certificates/90_Amiya Kishor Paul Niloy .pdf
+ create mode 100644 certificates/90_MD. SHOAIB.pdf
+ create mode 100644 certificates/90_Md. Rafin Shikder.pdf
+ create mode 100644 certificates/91_Md Sajjad Hossain Nahid .pdf
+ create mode 100644 certificates/91_Md. Mehedi Hasan Rohan .pdf
+ create mode 100644 certificates/91_Sumaiya Akter Suma.pdf
+ create mode 100644 certificates/92_Ahsan Habib Khan .pdf
+ create mode 100644 certificates/92_MD Al Shahoriar Hossain Tanim .pdf
+ create mode 100644 certificates/92_Sanjida Parvin Deepa .pdf
+ create mode 100644 certificates/93_Aranna Saha.pdf
+ create mode 100644 certificates/93_Md. Rabbi Hasan .pdf
+ create mode 100644 certificates/93_Tanzid Hasan Mahi.pdf
+ create mode 100644 certificates/94_Mahmudul Hasan .pdf
+ create mode 100644 certificates/94_Md Rabbi.pdf
+ create mode 100644 certificates/94_Mitali Banik .pdf
+ create mode 100644 certificates/95_MD. Nimul Hoque .pdf
+ create mode 100644 certificates/95_Mohammad Saifullah Monsoor.pdf
+ create mode 100644 certificates/95_Nahid Hasan.pdf
+ create mode 100644 certificates/96_Anika Tasnim .pdf
+ create mode 100644 certificates/96_Asmaul Husna Nipun .pdf
+ create mode 100644 certificates/96_Tanvir Hasan Siam .pdf
+ create mode 100644 certificates/97_Amio Das.pdf
+ create mode 100644 certificates/97_MD SADMAN SHAID .pdf
+ create mode 100644 certificates/97_Nayna Sarfaraj .pdf
+ create mode 100644 certificates/98_Md Wasin Ahmed .pdf
+ create mode 100644 certificates/98_Nabiul Hasan Munna.pdf
+ create mode 100644 certificates/98_Soliman Hossen Sady.pdf
+ create mode 100644 certificates/99_Simul Seam Rifat .pdf
+ create mode 100644 certificates/99_Talha Bin Khalid.pdf
+ create mode 100644 certificates/99_Yeamin.pdf
+ create mode 100644 certificates/9_Abdullah Mahmood.pdf
+ create mode 100644 certificates/9_Md Imran Hossain .pdf
+ create mode 100644 certificates/9_Raiba Rahman Opshori .pdf
+ create mode 100644 index.html
+ create mode 100644 script.js
+ create mode 100644 sqat-hero-loop.js
+ create mode 100644 sqat-summit-2026.html
+ create mode 100644 style.css
+ create mode 100644 verification.html
+ create mode 100644 verification.js
+
+C:\Users\Sabbir\Downloads\SQAT_CERTIFICATE_PORTAL>git push -u origin main
+To https://github.com/TheSourav-001/SQAT-CERTIFICATE-PORTAL.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/TheSourav-001/SQAT-CERTIFICATE-PORTAL.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+
+C:\Users\Sabbir\Downloads\SQAT_CERTIFICATE_PORTAL>
