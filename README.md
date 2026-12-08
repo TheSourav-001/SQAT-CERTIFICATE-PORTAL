@@ -24,14 +24,14 @@ The portal provides a searchable archive of official workshop PDFs and a separat
 
 ## Overview
 
-This is a static, responsive web application with no server-side application, database, API, authentication layer, package manager, or build step. The home page lists event workspaces. The AI Augmented Software Testing archive loads certificate metadata from `certificate-data.js` and PDFs from `certificates/`; the SQAT Summit 2026 page generates personalized PDFs in the browser from its JPG templates.
+This is a static, responsive web application with no server-side application, database, API, authentication layer, package manager, or build step. The home page lists event workspaces. The AI Augmented Software Testing archive loads certificate metadata from `certificate-data.js` and PDFs from the event's certificate folders; the SQAT Summit 2026 page generates personalized PDFs in the browser from its JPG templates.
 
 The current distribution contains **409 deployable AI Augmented Software Testing certificates**:
 
 - `EVENT/AI Augmented Software Testing/1. CERTIFICATE/`: 152 source certificates
 - `EVENT/AI Augmented Software Testing/2. CERTIFICATE/`: 147 source certificates
 - `EVENT/AI Augmented Software Testing/3. CERTIFICATE/`: 110 source certificates
-- `certificates/`: 409 deployable certificate PDFs
+- The searchable archive references all 409 PDFs directly from those three folders.
 
 `EVENT/SQAT SUMMIT 2026/` contains the JPG templates used by the role-based certificate generator. The Summit page currently generates certificates for participants, judges, organizers, and volunteers; it does not yet provide registry-based certificate lookup.
 
@@ -82,10 +82,12 @@ SQAT PORTAL/
 ├── certificate-verification-<token>.html # Central official SQAT verification page (QR target)
 ├── assets/
 │   └── sqat-logo.png          # Logo used by the deployed portal
-├── certificates/              # Deployable certificate PDFs
 ├── QR CODE/                   # Central verification QR image for certificates
 ├── EVENT/
-│   ├── AI Augmented Software Testing/ # Workshop source certificates
+│   ├── AI Augmented Software Testing/
+│   │   ├── 1. CERTIFICATE/    # Workshop certificate PDFs
+│   │   ├── 2. CERTIFICATE/    # Workshop certificate PDFs
+│   │   └── 3. CERTIFICATE/    # Workshop certificate PDFs
 │   └── SQAT SUMMIT 2026/       # JPG templates for the Summit certificate generator
 ├── ORGANIZATION LOGO/         # Source organisation logo asset
 ├── LICENSE                    # Project licensing terms
@@ -136,7 +138,7 @@ The name-search workflow is for the AI Augmented Software Testing archive. At pa
 {
 	name: "Participant Name",
 	normalizedName: "participant name",
-	file: "certificates/1_Participant%20Name.pdf"
+	file: "EVENT/AI%20Augmented%20Software%20Testing/1.%20CERTIFICATE/1_Participant%20Name.pdf"
 }
 ```
 
@@ -166,7 +168,7 @@ The AI Augmented Software Testing event is connected to the searchable PDF archi
 
 These steps apply to certificates in the searchable PDF archive. Summit certificates are generated from JPG templates on the Summit page and are not added to `certificate-data.js` by this workflow.
 
-1. Copy the PDF into `certificates/`.
+1. Copy the PDF into the appropriate `1. CERTIFICATE/`, `2. CERTIFICATE/`, or `3. CERTIFICATE/` folder under `EVENT/AI Augmented Software Testing/`.
 2. Give the file a unique filename. A numeric prefix is recommended for consistency, for example:
 
 	 ```text
@@ -179,7 +181,7 @@ These steps apply to certificates in the searchable PDF archive. Summit certific
 	 {
 		 "name": "Participant Name",
 		 "normalizedName": "participant name",
-		 "file": "certificates/410_Participant%20Name.pdf",
+		 "file": "EVENT/AI%20Augmented%20Software%20Testing/1.%20CERTIFICATE/410_Participant%20Name.pdf",
 		 "certificateId": "SQAT-2026-0410",
 		 "eventName": "Event or programme name",
 		 "organizer": "Organizing club or institution"
@@ -236,8 +238,11 @@ style.css
 script.js
 certificate-data.js
 assets/
-certificates/
 EVENT/
+  AI Augmented Software Testing/
+    1. CERTIFICATE/
+    2. CERTIFICATE/
+    3. CERTIFICATE/
 QR CODE/
 ```
 
@@ -245,7 +250,7 @@ QR CODE/
 
 - Confirm that `index.html` is at the published root.
 - Confirm that `certificate-data.js` loads before `script.js`.
-- Confirm that the `assets/`, `certificates/`, and `EVENT/` directories, including Summit JPG templates, are included in the deployment.
+- Confirm that the `assets/`, `EVENT/`, and `QR CODE/` directories, including all workshop certificate PDFs and Summit JPG templates, are included in the deployment.
 - Test a known participant name on the deployed URL.
 - Test archive PDF preview and download, plus Summit certificate preview and PDF export, on desktop and mobile browsers.
 - Verify that the support email and telephone links are current.
@@ -262,7 +267,7 @@ Check the spelling, then compare the submitted name with the `name` and `normali
 
 ### The preview does not load
 
-For an archive certificate, check that the PDF exists under `certificates/`, that its filename matches the index entry, and that the hosting provider serves PDF files. For a Summit certificate, check that the selected role's JPG template exists at the path used by `sqat-summit-2026.html`. Some browser privacy settings or extensions may also block embedded PDF viewers; use **View certificate** as a fallback for archive PDFs.
+For an archive certificate, check that the PDF exists under one of the three `EVENT/AI Augmented Software Testing/` certificate folders, that its filename and folder match the index entry, and that the hosting provider serves PDF files. For a Summit certificate, check that the selected role's JPG template exists at the path used by `sqat-summit-2026.html`. Some browser privacy settings or extensions may also block embedded PDF viewers; use **View certificate** as a fallback for archive PDFs.
 
 ### Download opens instead of saving
 
@@ -270,7 +275,7 @@ The `download` attribute is controlled by the browser and hosting environment. I
 
 ## Privacy and security
 
-This is a public static certificate portal. Certificate PDFs placed in `certificates/` are publicly accessible to anyone who knows or discovers their URL. Do not upload confidential documents or personal information that is not intended for public distribution.
+This is a public static certificate portal. Certificate PDFs placed in the event folders are publicly accessible to anyone who knows or discovers their URL. Do not upload confidential documents or personal information that is not intended for public distribution.
 
 The portal performs archive name matching locally in the browser; Summit names are also rendered locally onto the selected certificate template. Neither workflow includes analytics, authentication, or a backend service. Review certificate content and contact details before every public deployment.
 
