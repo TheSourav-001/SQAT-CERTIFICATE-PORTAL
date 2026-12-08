@@ -10,36 +10,77 @@ AM<!doctype html>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <style>
-    .verification-page { min-height: 100vh; display: grid; place-items: center; padding: 42px 0; }
+    .verification-page { min-height: 68vh; display: grid; place-items: center; padding: 42px 0; }
     .verification-shell { width: min(680px, calc(100% - 32px)); }
-    .verification-brand { display: inline-flex; align-items: center; gap: 12px; margin-bottom: 22px; color: var(--ink); font: 700 1rem "Space Grotesk", sans-serif; text-decoration: none; }
-    .verification-brand img { width: 72px; height: auto; }
-    .verification-card { padding: clamp(26px, 6vw, 48px); border: 1px solid rgba(255, 255, 255, .94); border-radius: 24px; background: rgba(255, 255, 255, .78); box-shadow: var(--shadow); backdrop-filter: blur(22px) saturate(140%); -webkit-backdrop-filter: blur(22px) saturate(140%); }
+    .verification-card { padding: 14px 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; text-align: left; }
     .verified-heading { display: flex; align-items: center; gap: 14px; }
     .verified-mark { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; color: #fff; background: var(--green); font-size: 1.5rem; box-shadow: 0 9px 20px rgba(22, 166, 111, .22); }
     .verification-card h1 { font-size: clamp(1.8rem, 5vw, 2.8rem); }
     .verification-card > p { color: var(--muted); margin: 18px 0 0; }
-    .verified-details { display: grid; gap: 16px; margin: 28px 0; padding: 22px; border: 1px solid rgba(7, 87, 184, .14); border-radius: 14px; background: rgba(235, 247, 255, .7); }
+    .verified-details { display: grid; gap: 16px; margin: 28px 0; padding: 20px 0; border: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); border-radius: 0; background: transparent; }
     .verified-details div { display: grid; gap: 3px; }
     .verified-details dt { color: var(--blue); font-size: .68rem; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
     .verified-details dd { margin: 0; font-weight: 700; }
     .verification-actions { display: flex; flex-wrap: wrap; gap: 10px; }
     .verification-actions a { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 18px; border-radius: 8px; color: #fff; background: var(--blue); font-size: .82rem; font-weight: 700; text-decoration: none; }
-    .verification-actions a.secondary { color: var(--blue); border: 1px solid #a9c2df; background: #fff; }
+    .verification-actions a.secondary { color: var(--blue); border: 1px solid #a9c2df; background: transparent; }
     .verification-error { border-left: 5px solid #d85449; }
-    @media (max-width: 520px) { .verification-page { padding: 24px 0; } .verification-brand { margin-left: 4px; } .verification-brand img { width: 62px; } .verification-actions a { flex: 1 1 100%; } }
+    @media (max-width: 520px) { .verification-page { min-height: 62vh; padding: 30px 0; } .verified-heading { align-items: flex-start; } .verification-actions a { flex: 1 1 100%; } }
   </style>
 </head>
 <body>
-  <main class="verification-page">
-    <div class="verification-shell">
-      <a class="verification-brand" href="index.html#find" aria-label="Back to SQAT Certificate Portal">
+  <header class="site-header">
+    <div class="shell nav-wrap">
+      <a class="brand" href="index.html#top" aria-label="SQAT Certificate Portal home">
         <img src="assets/sqat-logo-transparent.png" alt="SQAT logo">
         <span>Certificate Portal</span>
       </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html#top">Home</a>
+        <a href="index.html#events">Events</a>
+        <a href="ai-augmented-software-testing.html#find">Search certificates</a>
+        <a href="index.html#contact">Help</a>
+      </nav>
+    </div>
+  </header>
+  <main class="verification-page">
+    <div class="verification-shell">
       <section id="verification-result" class="verification-card" aria-live="polite"></section>
     </div>
   </main>
+  <footer class="site-footer">
+    <div class="shell footer-grid">
+      <div class="footer-brand">
+        <a class="footer-brand-home" href="index.html#top" aria-label="SQAT Certificate Portal home">
+          <img src="assets/sqat-logo-transparent.png" alt="SQAT logo">
+        </a>
+        <p>Official certificates and programme information from the Software Quality Assurance &amp; Testing Club at Daffodil International University.</p>
+        <a class="footer-site-link" href="https://sqat.site" target="_blank" rel="noopener noreferrer">Visit the official SQAT website <span aria-hidden="true">&#8599;</span></a>
+      </div>
+      <div class="footer-link-column">
+        <p class="footer-heading">Portal</p>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="index.html#top">Home</a>
+          <a href="index.html#events">All events</a>
+          <a href="ai-augmented-software-testing.html#find">AI Augmented archive</a>
+          <a href="index.html#contact">Help and support</a>
+        </nav>
+      </div>
+      <div class="footer-office">
+        <p class="footer-heading">Contact SQAT</p>
+        <p>KT, 6 Floor<br>Software Quality Assurance &amp; Testing Club<br>Department of Software Engineering<br>Daffodil Smart City</p>
+        <a href="mailto:sqatclub@diu.edu.bd">sqatclub@diu.edu.bd</a>
+        <a href="tel:+8801714403230">+880 1714 403230</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="shell footer-bottom-inner">
+        <p class="copyright">&copy; 2026 SQAT. All rights reserved.</p>
+        <p>Designed and maintained by <a href="https://github.com/TheSourav-001" target="_blank" rel="noopener noreferrer">Sourav Dipto Apu</a></p>
+        <a href="index.html#top">Back to top <span aria-hidden="true">&#8593;</span></a>
+      </div>
+    </div>
+  </footer>
   <script src="certificate-data.js"></script>
   <script src="verification.js"></script>
 </body>

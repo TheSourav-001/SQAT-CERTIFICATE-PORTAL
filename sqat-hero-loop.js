@@ -72,7 +72,6 @@
        PERSISTENT ROOM: wall, poster, desk, monitor frame, keyboard, hands
        ====================================================================== */
     var room = '';
-    room += '<rect width="1600" height="900" fill="url(#sqWall)"/>';
     /* poster */
     room += '<g transform="translate(60 120) rotate(-2)">' + R(0, 0, 210, 290, 14, '#fff', C.b300, 4) + R(14, 14, 182, 150, 10, C.b100) +
       '<g transform="translate(105 88)"><circle r="46" fill="#fff" stroke="' + C.b600 + '" stroke-width="7"/><path d="M33 33l30 30" stroke="' + C.b600 + '" stroke-width="10" stroke-linecap="round"/><g transform="translate(0 2)">' + bugIcon(.75, C.b600) + '</g></g>' +
@@ -88,7 +87,7 @@
     room += '<g transform="translate(200 744)"><path d="M-26 0h52l-6 -54h-40z" fill="#fff" stroke="' + C.b900 + '" stroke-width="4" stroke-linejoin="round"/><path d="M26 -40q22 4 16 22q-4 12 -20 12" stroke="' + C.b900 + '" stroke-width="4" fill="none"/>' + R(-18, -36, 36, 8, 4, C.b400) +
       '<path class="sqsteam" d="M-6 -62q-8 -12 0 -22t0 -18" stroke="' + C.b300 + '" stroke-width="4" fill="none" stroke-linecap="round"/><path class="sqsteam d2" d="M8 -62q-8 -12 0 -22t0 -18" stroke="' + C.b300 + '" stroke-width="4" fill="none" stroke-linecap="round"/></g>';
     /* monitor */
-    room += R(250, 78, 1100, 616, 30, '#fff', C.b900, 6) + R(268, 96, 1064, 580, 18, C.b100) +
+    room += R(250, 78, 1100, 616, 30, 'transparent', C.b900, 6) + R(268, 96, 1064, 580, 18, 'transparent') +
       '<path d="M700 694h200l24 40H676z" fill="#E2E8F0" stroke="' + C.b900 + '" stroke-width="5" stroke-linejoin="round"/>';
     /* keyboard */
     room += '<g transform="translate(800 790)"><path d="M-290 -40H290L330 56H-330Z" fill="#fff" stroke="' + C.b900 + '" stroke-width="5" stroke-linejoin="round"/>';
@@ -105,7 +104,7 @@
     /* ---- S1 requirement review (0 - 12.5) ---- */
     var hl = reg('hl1', [[0, 'transform:scaleX(0)'], [4, 'transform:scaleX(0)'], [6, 'transform:scaleX(1)'], [12.5, 'transform:scaleX(1)'], [100, 'transform:scaleX(1)']]);
     S += an(V(0, 12.5),
-      R(0, 0, 1020, 520, 0, C.b50) + R(110, 54, 800, 372, 20, '#fff', C.b200, 3) + R(140, 84, 96, 36, 18, C.b100) + T(188, 109, 'REQ-12', 19, C.b700, { a: 'middle', w: 700 }) +
+      R(0, 0, 1020, 520, 0, 'transparent') + R(110, 54, 800, 372, 20, '#fff', C.b200, 3) + R(140, 84, 96, 36, 18, C.b100) + T(188, 109, 'REQ-12', 19, C.b700, { a: 'middle', w: 700 }) +
       T(140, 176, 'Login with email and password', 36, C.ink, { w: 800 }) +
       T(140, 238, 'User enters email and password', 26, C.slate, { w: 500 }) + T(140, 288, 'Valid user opens the dashboard', 26, C.slate, { w: 500 }) +
       '<g class="an ol ' + hl + '"><rect x="132" y="306" width="540" height="46" rx="8" fill="#FDE68A"/></g>' + T(140, 340, 'Password rules: ???', 26, C.ink, { w: 700 }) +
@@ -114,7 +113,7 @@
 
     /* ---- S2 test case design (12.5 - 25) ---- */
     var rows = [['TC-01', 'Valid email + valid password', 'Opens dashboard'], ['TC-02', 'Wrong password', 'Error message shown'], ['TC-03', 'Empty email and password', 'Validation message'], ['TC-04', 'Password length 7 vs 8 (boundary)', '7 rejected, 8 accepted']];
-    var s2 = R(0, 0, 1020, 520, 0, C.b50) + T(60, 62, 'Test cases: Login', 32, C.ink, { w: 800 }) + R(60, 88, 900, 50, 12, C.b600) + T(88, 121, 'ID', 20, '#fff', { w: 700 }) + T(210, 121, 'Scenario', 20, '#fff', { w: 700 }) + T(630, 121, 'Expected result', 20, '#fff', { w: 700 });
+    var s2 = R(0, 0, 1020, 520, 0, 'transparent') + T(60, 62, 'Test cases: Login', 32, C.ink, { w: 800 }) + R(60, 88, 900, 50, 12, C.b600) + T(88, 121, 'ID', 20, '#fff', { w: 700 }) + T(210, 121, 'Scenario', 20, '#fff', { w: 700 }) + T(630, 121, 'Expected result', 20, '#fff', { w: 700 });
     rows.forEach(function (r, i) {
       var t0 = 13.4 + i * 1.9;
       s2 += an(V(t0, 25), R(60, 146 + i * 66, 900, 58, 10, i % 2 ? C.b50 : '#fff', C.b200, 2) + T(88, 183 + i * 66, r[0], 22, C.b700, { w: 800, mono: 1 }) + T(210, 183 + i * 66, r[1], 22, C.ink, { w: 600 }) + T(630, 183 + i * 66, r[2], 22, C.slate, { w: 500 }));
@@ -127,7 +126,7 @@
     /* ---- S3 manual & exploratory testing (25 - 37.5) ---- */
     var spin = reg('spin3', [[0, 'transform:rotate(0)'], [100, 'transform:rotate(36000deg)']]);
     var flash = reg('flash3', [[0, 'opacity:0'], [34, 'opacity:0'], [34.2, 'opacity:.45'], [35.4, 'opacity:0'], [100, 'opacity:0']]);
-    var s3 = R(0, 0, 1020, 520, 0, C.b50) + R(30, 30, 380, 460, 20, '#fff', C.b200, 3) + T(60, 80, 'Test run', 28, C.ink, { w: 800 });
+    var s3 = R(0, 0, 1020, 520, 0, 'transparent') + R(30, 30, 380, 460, 20, '#fff', C.b200, 3) + T(60, 80, 'Test run', 28, C.ink, { w: 800 });
     var tcs = [['TC-01', 'Valid login', 27.6], ['TC-02', 'Wrong password', 29.6], ['TC-03', 'Empty fields', 34.6], ['TC-04', 'Boundary 7 / 8', 0]];
     tcs.forEach(function (t, i) {
       var y = 140 + i * 82;
@@ -147,7 +146,7 @@
     S += an(V(25, 37.5), s3);
 
     /* ---- S4 bug report (37.5 - 50) + S5 retest (50 - 60) + kanban (37.5 - 60.5) ---- */
-    var s4 = R(0, 0, 1020, 520, 0, C.b50) + R(30, 20, 640, 300, 18, '#fff', C.b200, 3) + T(58, 66, 'Bug report', 28, C.ink, { w: 800 }) + R(214, 40, 110, 36, 18, C.red2) + T(269, 65, 'BUG-101', 18, '#B91C1C', { a: 'middle', w: 800, mono: 1 });
+    var s4 = R(0, 0, 1020, 520, 0, 'transparent') + R(30, 20, 640, 300, 18, '#fff', C.b200, 3) + T(58, 66, 'Bug report', 28, C.ink, { w: 800 }) + R(214, 40, 110, 36, 18, C.red2) + T(269, 65, 'BUG-101', 18, '#B91C1C', { a: 'middle', w: 800, mono: 1 });
     [['Title', 'Login crashes on empty password', 38.4], ['Steps', 'Open Login, leave fields empty, Submit', 39.8], ['Expected', 'Validation message', 41.2], ['Actual', 'App crashes (500)', 42.6]].forEach(function (r, i) {
       s4 += an(V(r[2], 50), T(58, 112 + i * 40, r[0], 17, C.slate, { w: 600 }) + T(168, 112 + i * 40, r[1], 22, C.ink, { w: 600 }));
     });
@@ -159,7 +158,7 @@
       an(V(42.6, 50), '<circle cx="754" cy="196" r="24" fill="' + C.b400 + '"/><circle cx="754" cy="190" r="9" fill="#fff"/><path d="M738 212q16 -16 32 0" fill="#fff"/>' + T(796, 190, 'Developer', 20, C.ink, { w: 700 }) + T(796, 214, 'working on fix', 17, C.slate, { w: 500 }));
     S += an(V(37.5, 50), s4);
     /* S5 retest */
-    var s5 = R(0, 0, 1020, 520, 0, C.b50) + R(30, 20, 640, 300, 18, '#fff', C.b200, 3) + T(58, 66, 'Retest: TC-03 Empty fields', 28, C.ink, { w: 800 }) +
+    var s5 = R(0, 0, 1020, 520, 0, 'transparent') + R(30, 20, 640, 300, 18, '#fff', C.b200, 3) + T(58, 66, 'Retest: TC-03 Empty fields', 28, C.ink, { w: 800 }) +
       R(58, 96, 584, 56, 12, C.b50, C.b200, 2) + T(78, 132, 'Password', 22, C.slate, { w: 500 }) + R(58, 176, 584, 56, 12, C.b600) + T(350, 212, 'Submit', 24, '#fff', { a: 'middle', w: 700 }) +
       an(P(52.4, 60), R(58, 246, 584, 56, 14, C.green2, C.green, 3) + tick(92, 274, C.green, .9) + T(120, 282, 'Please enter your password', 24, '#166534', { w: 700 }), true) +
       R(700, 20, 290, 300, 18, '#fff', C.b200, 3) + T(724, 66, 'Status', 18, C.slate, { w: 600 }) +
@@ -180,7 +179,7 @@
     S += an(V(37.5, 60.5), kb);
 
     /* ---- S6 automation (60 - 75) ---- */
-    var s6 = R(0, 0, 1020, 520, 0, C.b50) + R(30, 20, 470, 480, 18, '#0B1B3A') + R(30, 20, 470, 40, 18, '#16294F') + '<circle cx="56" cy="40" r="7" fill="#EF4444"/><circle cx="80" cy="40" r="7" fill="#F59E0B"/><circle cx="104" cy="40" r="7" fill="#22C55E"/>';
+    var s6 = R(0, 0, 1020, 520, 0, 'transparent') + R(30, 20, 470, 480, 18, '#0B1B3A') + R(30, 20, 470, 40, 18, '#16294F') + '<circle cx="56" cy="40" r="7" fill="#EF4444"/><circle cx="80" cy="40" r="7" fill="#F59E0B"/><circle cx="104" cy="40" r="7" fill="#22C55E"/>';
     s6 += an(V(60.8, 75), T(54, 100, '$ npx playwright test', 20, '#E2E8F0', { mono: 1, w: 600 })) + an(V(62, 75), T(54, 134, 'Running 4 tests with 4 workers', 18, '#94A3B8', { mono: 1, w: 500 }));
     [['TC-01 valid login', 63], ['TC-02 wrong password', 64.2], ['TC-03 empty fields', 65.4], ['TC-04 boundary 7 / 8', 66.6]].forEach(function (t, i) {
       s6 += an(V(t[1], 75), tick(64, 186 + i * 44, '#4ADE80', .8) + T(88, 192 + i * 44, t[0], 20, '#E2E8F0', { mono: 1, w: 500 }));
@@ -199,7 +198,7 @@
     S += an(V(60, 75), s6);
 
     /* ---- S7 CI/CD + regression (75 - 87.5) ---- */
-    var s7 = R(0, 0, 1020, 520, 0, C.b50) + T(60, 76, 'Pipeline: main', 32, C.ink, { w: 800 }) + R(330, 46, 120, 40, 20, C.b100) + T(390, 73, 'Running', 19, C.b700, { a: 'middle', w: 800 });
+    var s7 = R(0, 0, 1020, 520, 0, 'transparent') + T(60, 76, 'Pipeline: main', 32, C.ink, { w: 800 }) + R(330, 46, 120, 40, 20, C.b100) + T(390, 73, 'Running', 19, C.b700, { a: 'middle', w: 800 });
     s7 += '<path d="M90 240H930" stroke="' + C.line + '" stroke-width="10" stroke-linecap="round"/>';
     var gl = reg('gline', [[0, 'transform:scaleX(0)'], [76, 'transform:scaleX(0)'], [86, 'transform:scaleX(1)'], [100, 'transform:scaleX(1)']]);
     s7 += '<g class="an ol ' + gl + '"><path d="M90 240H930" stroke="' + C.green + '" stroke-width="10" stroke-linecap="round"/></g>';
@@ -223,7 +222,7 @@
     /* ---- S8 release sign-off (87.5 - 98) ---- */
     var circ = 2 * Math.PI * 100;
     var arc = reg('donut', [[0, 'stroke-dashoffset:' + f(circ)], [88.2, 'stroke-dashoffset:' + f(circ)], [91, 'stroke-dashoffset:' + f(circ * 0.02)], [100, 'stroke-dashoffset:' + f(circ * 0.02)]]);
-    var s8 = R(0, 0, 1020, 520, 0, C.b50) + '<g transform="translate(220 200)"><circle r="100" fill="none" stroke="' + C.b100 + '" stroke-width="30"/><circle class="an ' + arc + '" r="100" fill="none" stroke="' + C.b600 + '" stroke-width="30" stroke-linecap="round" stroke-dasharray="' + f(circ) + '" transform="rotate(-90)"/>' +
+    var s8 = R(0, 0, 1020, 520, 0, 'transparent') + '<g transform="translate(220 200)"><circle r="100" fill="none" stroke="' + C.b100 + '" stroke-width="30"/><circle class="an ' + arc + '" r="100" fill="none" stroke="' + C.b600 + '" stroke-width="30" stroke-linecap="round" stroke-dasharray="' + f(circ) + '" transform="rotate(-90)"/>' +
       T(0, 12, '98%', 56, C.ink, { a: 'middle', w: 900 }) + T(0, 42, 'Pass rate', 20, C.slate, { a: 'middle', w: 600 }) + '</g>';
     [['Defects closed', '12 / 12', 88.6], ['Automation coverage', '91%', 89.4], ['Open critical bugs', '0', 90.2]].forEach(function (m, i) {
       s8 += an(V(m[2], 98), R(440, 50 + i * 112, 540, 92, 18, '#fff', C.b200, 3) + T(472, 106 + i * 112, m[0], 24, C.slate, { w: 600 }) + T(948, 108 + i * 112, m[1], 40, C.b700, { a: 'end', w: 900 }));
@@ -238,7 +237,7 @@
     var cursor = '<g class="an ' + cur + '"><path d="M0 0L0 34L9 26L15 40L22 37L16 24L28 24Z" fill="#fff" stroke="' + C.ink + '" stroke-width="2.5" stroke-linejoin="round"/></g>';
     var ripple = an(V(33.8, 34.8), '<circle cx="720" cy="320" r="30" fill="none" stroke="' + C.b600 + '" stroke-width="4"/>') + an(V(91.3, 92.2), '<circle cx="700" cy="462" r="30" fill="none" stroke="#fff" stroke-width="4"/>');
 
-    var screen = '<g transform="translate(290 120)" clip-path="url(#sqClip)">' + R(0, 0, 1020, 520, 0, '#fff') + S + ripple + cursor + '</g>';
+    var screen = '<g transform="translate(290 120)" clip-path="url(#sqClip)">' + R(0, 0, 1020, 520, 0, 'transparent') + S + ripple + cursor + '</g>';
 
     /* ======================================================================
        OVERLAYS OUTSIDE THE SCREEN: bug creature, developer, robot arm, rocket
@@ -294,8 +293,7 @@
     }
 
     var svg = '<svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated story of an SQA engineer testing software">' +
-      '<defs><linearGradient id="sqWall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EAF2FF"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient>' +
-      '<clipPath id="sqClip"><rect width="1020" height="520" rx="10"/></clipPath></defs>' +
+      '<defs><clipPath id="sqClip"><rect width="1020" height="520" rx="10"/></clipPath></defs>' +
       '<g class="sqroot">' + room + screen + ov + hands + caps + '</g></svg>';
 
     /* ------------------------------- css ------------------------------- */
@@ -325,8 +323,8 @@
   var current = null;
   var fillCss = '.sqbg.sq-fill{position:absolute!important;top:0;right:0;bottom:0;width:58%;z-index:1!important;overflow:hidden;border:0;border-radius:0;background:transparent;pointer-events:none;display:flex;align-items:center;justify-content:flex-end}' +
     '.sqbg.sq-fill svg{width:100%;height:100%;display:block;opacity:.84}' +
-    '.sqbg.sq-fill:after{content:"";position:absolute;z-index:1;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(234,242,255,1) 0%,rgba(234,242,255,.72) 18%,rgba(234,242,255,0) 42%,rgba(234,242,255,0) 92%,rgba(234,242,255,.9) 100%),linear-gradient(180deg,rgba(234,242,255,.92) 0%,rgba(234,242,255,0) 14%,rgba(234,242,255,0) 86%,rgba(234,242,255,.95) 100%)}' +
-    '@media (max-width:900px){.sqbg.sq-fill{position:relative!important;order:2;width:100%;aspect-ratio:16/9;margin-top:-60px}.sqbg.sq-fill:after{background:linear-gradient(180deg,rgba(234,242,255,1) 0%,rgba(234,242,255,0) 18%,rgba(234,242,255,0) 88%,rgba(234,242,255,.95) 100%)}}';
+    '.sqbg.sq-fill:after{content:"";position:absolute;z-index:1;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(247,251,255,.96) 0%,rgba(247,251,255,.52) 10%,rgba(247,251,255,0) 34%)}' +
+    '@media (max-width:900px){.sqbg.sq-fill{position:relative!important;order:2;width:100%;aspect-ratio:16/9;margin-top:-60px}.sqbg.sq-fill:after{background:linear-gradient(180deg,rgba(247,251,255,.94) 0%,rgba(247,251,255,.28) 12%,rgba(247,251,255,0) 30%)}}';
 
   function mount(o) {
     o = o || {};
