@@ -276,6 +276,10 @@ window.eventCertificateData = {
         "studentId": "232-35-142"
       },
       {
+        "name": "Meraj Uddin Biswas",
+        "studentId": "232-35-037"
+      },
+      {
         "name": "Md Adnan Rafi",
         "studentId": "242-35-466"
       },
